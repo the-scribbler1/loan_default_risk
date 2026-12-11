@@ -222,4 +222,4 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 output.txt
-
+notes/day4_results.txt
