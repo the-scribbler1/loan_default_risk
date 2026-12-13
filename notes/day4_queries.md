@@ -11,3 +11,4 @@ Query 6, average loan size and duration, defaulters versus non defaulters:
 
 Does the SQL agree with the model's top risk factors (education purpose, negative checking balance, low savings)?
 Result 1: 1000 applicants, 30.0 percent default rate
+Result 2: purpose with the highest default rate is ___
