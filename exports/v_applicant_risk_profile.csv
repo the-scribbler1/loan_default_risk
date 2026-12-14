@@ -1,0 +1,1001 @@
+applicant_id,purpose,checking_status,savings_status,credit_amount,duration,age,age_group,amount_band,is_default
+1,radio/tv,<0,no known savings,1169,6,67,25 and over,Under 2000,0
+2,radio/tv,0<=X<200,<100,5951,48,22,Under 25,5000 and over,1
+3,education,no checking,<100,2096,12,49,25 and over,2000 to 4999,0
+4,furniture/equipment,<0,<100,7882,42,45,25 and over,5000 and over,0
+5,new car,<0,<100,4870,24,53,25 and over,2000 to 4999,1
+6,education,no checking,no known savings,9055,36,35,25 and over,5000 and over,0
+7,furniture/equipment,no checking,500<=X<1000,2835,24,53,25 and over,2000 to 4999,0
+8,used car,0<=X<200,<100,6948,36,35,25 and over,5000 and over,0
+9,radio/tv,no checking,>=1000,3059,12,61,25 and over,2000 to 4999,0
+10,new car,0<=X<200,<100,5234,30,28,25 and over,5000 and over,1
+11,new car,0<=X<200,<100,1295,12,25,25 and over,Under 2000,1
+12,business,<0,<100,4308,48,24,Under 25,2000 to 4999,1
+13,radio/tv,0<=X<200,<100,1567,12,22,Under 25,Under 2000,0
+14,new car,<0,<100,1199,24,60,25 and over,Under 2000,1
+15,new car,<0,<100,1403,15,28,25 and over,Under 2000,0
+16,radio/tv,<0,100<=X<500,1282,24,32,25 and over,Under 2000,1
+17,radio/tv,no checking,no known savings,2424,24,53,25 and over,2000 to 4999,0
+18,business,<0,no known savings,8072,30,25,25 and over,5000 and over,0
+19,used car,0<=X<200,<100,12579,24,44,25 and over,5000 and over,1
+20,radio/tv,no checking,500<=X<1000,3430,24,31,25 and over,2000 to 4999,0
+21,new car,no checking,<100,2134,9,48,25 and over,2000 to 4999,0
+22,radio/tv,<0,500<=X<1000,2647,6,44,25 and over,2000 to 4999,0
+23,new car,<0,<100,2241,10,48,25 and over,2000 to 4999,0
+24,used car,0<=X<200,100<=X<500,1804,12,44,25 and over,Under 2000,0
+25,furniture/equipment,no checking,no known savings,2069,10,26,25 and over,2000 to 4999,0
+26,furniture/equipment,<0,<100,1374,6,36,25 and over,Under 2000,0
+27,radio/tv,no checking,<100,426,6,39,25 and over,Under 2000,0
+28,radio/tv,>=200,>=1000,409,12,42,25 and over,Under 2000,0
+29,radio/tv,0<=X<200,<100,2415,7,34,25 and over,2000 to 4999,0
+30,business,<0,<100,6836,60,63,25 and over,5000 and over,1
+31,business,0<=X<200,>=1000,1913,18,36,25 and over,Under 2000,0
+32,furniture/equipment,<0,<100,4020,24,27,25 and over,2000 to 4999,0
+33,new car,0<=X<200,100<=X<500,5866,18,30,25 and over,5000 and over,0
+34,business,no checking,no known savings,1264,12,57,25 and over,Under 2000,0
+35,furniture/equipment,>=200,<100,1474,12,33,25 and over,Under 2000,0
+36,radio/tv,0<=X<200,<100,4746,45,25,25 and over,2000 to 4999,1
+37,education,no checking,<100,6110,48,31,25 and over,5000 and over,0
+38,radio/tv,>=200,<100,2100,18,37,25 and over,2000 to 4999,1
+39,domestic appliance,>=200,<100,1225,10,37,25 and over,Under 2000,0
+40,radio/tv,0<=X<200,<100,458,9,24,Under 25,Under 2000,0
+41,radio/tv,no checking,500<=X<1000,2333,30,30,25 and over,2000 to 4999,0
+42,radio/tv,0<=X<200,500<=X<1000,1158,12,26,25 and over,Under 2000,0
+43,repairs,0<=X<200,<100,6204,18,44,25 and over,5000 and over,0
+44,used car,<0,100<=X<500,6187,30,24,Under 25,5000 and over,0
+45,used car,<0,<100,6143,48,58,25 and over,5000 and over,1
+46,new car,no checking,<100,1393,11,35,25 and over,Under 2000,0
+47,radio/tv,no checking,500<=X<1000,2299,36,39,25 and over,2000 to 4999,0
+48,used car,<0,500<=X<1000,1352,6,23,Under 25,Under 2000,0
+49,new car,no checking,<100,7228,11,39,25 and over,5000 and over,0
+50,radio/tv,no checking,100<=X<500,2073,12,28,25 and over,2000 to 4999,0
+51,furniture/equipment,0<=X<200,no known savings,2333,24,29,25 and over,2000 to 4999,0
+52,used car,0<=X<200,<100,5965,27,30,25 and over,5000 and over,0
+53,radio/tv,no checking,<100,1262,12,25,25 and over,Under 2000,0
+54,used car,no checking,no known savings,3378,18,31,25 and over,2000 to 4999,0
+55,new car,0<=X<200,<100,2225,36,57,25 and over,2000 to 4999,1
+56,new car,no checking,no known savings,783,6,26,25 and over,Under 2000,0
+57,radio/tv,0<=X<200,no known savings,6468,12,52,25 and over,5000 and over,1
+58,radio/tv,no checking,<100,9566,36,31,25 and over,5000 and over,0
+59,new car,>=200,<100,1961,18,23,Under 25,Under 2000,0
+60,furniture/equipment,<0,<100,6229,36,23,Under 25,5000 and over,1
+61,business,0<=X<200,<100,1391,9,27,25 and over,Under 2000,0
+62,radio/tv,0<=X<200,no known savings,1537,15,50,25 and over,Under 2000,0
+63,business,0<=X<200,<100,1953,36,61,25 and over,Under 2000,1
+64,business,0<=X<200,<100,14421,48,25,25 and over,5000 and over,1
+65,radio/tv,no checking,<100,3181,24,26,25 and over,2000 to 4999,0
+66,repairs,no checking,no known savings,5190,27,48,25 and over,5000 and over,0
+67,radio/tv,no checking,<100,2171,12,29,25 and over,2000 to 4999,0
+68,new car,0<=X<200,>=1000,1007,12,22,Under 25,Under 2000,0
+69,education,no checking,<100,1819,36,37,25 and over,Under 2000,1
+70,radio/tv,no checking,no known savings,2394,36,25,25 and over,2000 to 4999,0
+71,used car,no checking,<100,8133,36,30,25 and over,5000 and over,0
+72,radio/tv,no checking,no known savings,730,7,46,25 and over,Under 2000,0
+73,other,<0,<100,1164,8,51,25 and over,Under 2000,0
+74,business,0<=X<200,<100,5954,42,41,25 and over,5000 and over,0
+75,education,<0,no known savings,1977,36,40,25 and over,Under 2000,1
+76,used car,<0,<100,1526,12,66,25 and over,Under 2000,0
+77,radio/tv,<0,<100,3965,42,34,25 and over,2000 to 4999,1
+78,radio/tv,0<=X<200,<100,4771,11,51,25 and over,2000 to 4999,0
+79,used car,no checking,no known savings,9436,54,39,25 and over,5000 and over,0
+80,furniture/equipment,0<=X<200,<100,3832,30,22,Under 25,2000 to 4999,0
+81,radio/tv,no checking,no known savings,5943,24,44,25 and over,5000 and over,1
+82,radio/tv,no checking,500<=X<1000,1213,15,47,25 and over,Under 2000,0
+83,business,no checking,100<=X<500,1568,18,24,Under 25,Under 2000,0
+84,other,<0,<100,1755,24,58,25 and over,Under 2000,0
+85,radio/tv,<0,<100,2315,10,52,25 and over,2000 to 4999,0
+86,business,no checking,<100,1412,12,29,25 and over,Under 2000,0
+87,furniture/equipment,0<=X<200,<100,1295,18,27,25 and over,Under 2000,0
+88,education,0<=X<200,100<=X<500,12612,36,47,25 and over,5000 and over,1
+89,new car,<0,100<=X<500,2249,18,30,25 and over,2000 to 4999,0
+90,repairs,<0,<100,1108,12,28,25 and over,Under 2000,1
+91,radio/tv,no checking,<100,618,12,56,25 and over,Under 2000,0
+92,used car,<0,<100,1409,12,54,25 and over,Under 2000,0
+93,radio/tv,no checking,no known savings,797,12,33,25 and over,Under 2000,1
+94,furniture/equipment,>=200,no known savings,3617,24,20,Under 25,2000 to 4999,0
+95,new car,0<=X<200,>=1000,1318,12,54,25 and over,Under 2000,0
+96,business,0<=X<200,<100,15945,54,58,25 and over,5000 and over,1
+97,education,no checking,no known savings,2012,12,61,25 and over,2000 to 4999,0
+98,business,0<=X<200,100<=X<500,2622,18,34,25 and over,2000 to 4999,0
+99,radio/tv,0<=X<200,<100,2337,36,36,25 and over,2000 to 4999,0
+100,used car,0<=X<200,no known savings,7057,20,36,25 and over,5000 and over,0
+101,new car,no checking,100<=X<500,1469,24,41,25 and over,Under 2000,0
+102,radio/tv,0<=X<200,<100,2323,36,24,Under 25,2000 to 4999,0
+103,radio/tv,no checking,<100,932,6,24,Under 25,Under 2000,0
+104,furniture/equipment,0<=X<200,<100,1919,9,35,25 and over,Under 2000,0
+105,used car,no checking,no known savings,2445,12,26,25 and over,2000 to 4999,0
+106,other,0<=X<200,<100,11938,24,39,25 and over,5000 and over,1
+107,new car,no checking,<100,6458,18,39,25 and over,5000 and over,1
+108,new car,0<=X<200,<100,6078,12,32,25 and over,5000 and over,0
+109,furniture/equipment,<0,no known savings,7721,24,30,25 and over,5000 and over,0
+110,business,0<=X<200,500<=X<1000,1410,14,35,25 and over,Under 2000,0
+111,business,0<=X<200,100<=X<500,1449,6,31,25 and over,Under 2000,0
+112,education,>=200,<100,392,15,23,Under 25,Under 2000,0
+113,new car,0<=X<200,<100,6260,18,28,25 and over,5000 and over,0
+114,new car,no checking,<100,7855,36,25,25 and over,5000 and over,1
+115,radio/tv,<0,500<=X<1000,1680,12,35,25 and over,Under 2000,0
+116,radio/tv,no checking,no known savings,3578,48,47,25 and over,2000 to 4999,0
+117,radio/tv,<0,no known savings,7174,42,30,25 and over,5000 and over,1
+118,furniture/equipment,<0,no known savings,2132,10,27,25 and over,2000 to 4999,0
+119,furniture/equipment,<0,500<=X<1000,4281,33,23,Under 25,2000 to 4999,1
+120,new car,0<=X<200,500<=X<1000,2366,12,36,25 and over,2000 to 4999,0
+121,radio/tv,<0,<100,1835,21,25,25 and over,Under 2000,1
+122,used car,no checking,<100,3868,24,41,25 and over,2000 to 4999,0
+123,furniture/equipment,no checking,<100,1768,12,24,Under 25,Under 2000,0
+124,new car,>=200,<100,781,10,63,25 and over,Under 2000,0
+125,furniture/equipment,0<=X<200,no known savings,1924,18,27,25 and over,Under 2000,1
+126,new car,<0,<100,2121,12,30,25 and over,2000 to 4999,0
+127,radio/tv,<0,<100,701,12,40,25 and over,Under 2000,0
+128,repairs,0<=X<200,<100,639,12,30,25 and over,Under 2000,1
+129,used car,0<=X<200,<100,1860,12,34,25 and over,Under 2000,0
+130,new car,<0,<100,3499,12,29,25 and over,2000 to 4999,1
+131,new car,0<=X<200,no known savings,8487,48,24,Under 25,5000 and over,0
+132,education,<0,<100,6887,36,29,25 and over,5000 and over,1
+133,furniture/equipment,no checking,<100,2708,15,27,25 and over,2000 to 4999,0
+134,furniture/equipment,no checking,<100,1984,18,47,25 and over,Under 2000,0
+135,radio/tv,no checking,100<=X<500,10144,60,21,Under 25,5000 and over,0
+136,radio/tv,no checking,no known savings,1240,12,38,25 and over,Under 2000,0
+137,used car,no checking,>=1000,8613,27,27,25 and over,5000 and over,0
+138,radio/tv,0<=X<200,500<=X<1000,766,12,66,25 and over,Under 2000,1
+139,radio/tv,0<=X<200,no known savings,2728,15,35,25 and over,2000 to 4999,0
+140,radio/tv,>=200,<100,1881,12,44,25 and over,Under 2000,0
+141,new car,>=200,>=1000,709,6,27,25 and over,Under 2000,0
+142,radio/tv,0<=X<200,<100,4795,36,30,25 and over,2000 to 4999,0
+143,radio/tv,<0,<100,3416,27,27,25 and over,2000 to 4999,0
+144,furniture/equipment,<0,<100,2462,18,22,Under 25,2000 to 4999,1
+145,furniture/equipment,no checking,<100,2288,21,23,Under 25,2000 to 4999,0
+146,business,0<=X<200,100<=X<500,3566,48,30,25 and over,2000 to 4999,0
+147,new car,<0,<100,860,6,39,25 and over,Under 2000,0
+148,new car,no checking,100<=X<500,682,12,51,25 and over,Under 2000,0
+149,furniture/equipment,<0,<100,5371,36,28,25 and over,5000 and over,0
+150,radio/tv,no checking,>=1000,1582,18,46,25 and over,Under 2000,0
+151,radio/tv,no checking,100<=X<500,1346,6,42,25 and over,Under 2000,0
+152,radio/tv,no checking,<100,1924,10,38,25 and over,Under 2000,0
+153,radio/tv,>=200,<100,5848,36,24,Under 25,5000 and over,0
+154,used car,0<=X<200,>=1000,7758,24,29,25 and over,5000 and over,0
+155,business,0<=X<200,100<=X<500,6967,24,36,25 and over,5000 and over,0
+156,furniture/equipment,<0,<100,1282,12,20,Under 25,Under 2000,1
+157,repairs,<0,100<=X<500,1288,9,48,25 and over,Under 2000,0
+158,retraining,<0,<100,339,12,45,25 and over,Under 2000,0
+159,new car,0<=X<200,100<=X<500,3512,24,38,25 and over,2000 to 4999,0
+160,radio/tv,no checking,no known savings,1898,6,34,25 and over,Under 2000,0
+161,radio/tv,no checking,100<=X<500,2872,24,36,25 and over,2000 to 4999,0
+162,new car,no checking,<100,1055,18,30,25 and over,Under 2000,0
+163,domestic appliance,no checking,500<=X<1000,1262,15,36,25 and over,Under 2000,0
+164,new car,0<=X<200,<100,7308,10,70,25 and over,5000 and over,0
+165,new car,no checking,500<=X<1000,909,36,36,25 and over,Under 2000,0
+166,furniture/equipment,no checking,500<=X<1000,2978,6,32,25 and over,2000 to 4999,0
+167,furniture/equipment,<0,<100,1131,18,33,25 and over,Under 2000,1
+168,furniture/equipment,0<=X<200,>=1000,1577,11,20,Under 25,Under 2000,0
+169,furniture/equipment,no checking,<100,3972,24,25,25 and over,2000 to 4999,0
+170,business,0<=X<200,<100,1935,24,31,25 and over,Under 2000,1
+171,new car,<0,<100,950,15,33,25 and over,Under 2000,1
+172,furniture/equipment,no checking,<100,763,12,26,25 and over,Under 2000,0
+173,furniture/equipment,0<=X<200,<100,2064,24,34,25 and over,2000 to 4999,1
+174,radio/tv,0<=X<200,<100,1414,8,33,25 and over,Under 2000,0
+175,education,<0,<100,3414,21,26,25 and over,2000 to 4999,1
+176,used car,no checking,no known savings,7485,30,53,25 and over,5000 and over,1
+177,furniture/equipment,<0,<100,2577,12,42,25 and over,2000 to 4999,0
+178,radio/tv,<0,500<=X<1000,338,6,52,25 and over,Under 2000,0
+179,radio/tv,no checking,<100,1963,12,31,25 and over,Under 2000,0
+180,new car,<0,<100,571,21,65,25 and over,Under 2000,0
+181,business,no checking,<100,9572,36,28,25 and over,5000 and over,1
+182,business,0<=X<200,<100,4455,36,30,25 and over,2000 to 4999,1
+183,new car,<0,no known savings,1647,21,40,25 and over,Under 2000,1
+184,furniture/equipment,no checking,>=1000,3777,24,50,25 and over,2000 to 4999,0
+185,new car,0<=X<200,<100,884,18,36,25 and over,Under 2000,1
+186,radio/tv,no checking,<100,1360,15,31,25 and over,Under 2000,0
+187,used car,0<=X<200,<100,5129,9,74,25 and over,5000 and over,1
+188,new car,0<=X<200,<100,1175,16,68,25 and over,Under 2000,0
+189,radio/tv,<0,100<=X<500,674,12,20,Under 25,Under 2000,1
+190,furniture/equipment,0<=X<200,<100,3244,18,33,25 and over,2000 to 4999,0
+191,business,no checking,>=1000,4591,24,54,25 and over,2000 to 4999,1
+192,business,0<=X<200,100<=X<500,3844,48,34,25 and over,2000 to 4999,1
+193,business,0<=X<200,<100,3915,27,36,25 and over,2000 to 4999,1
+194,radio/tv,no checking,<100,2108,6,29,25 and over,2000 to 4999,0
+195,radio/tv,0<=X<200,100<=X<500,3031,45,21,Under 25,2000 to 4999,1
+196,education,0<=X<200,<100,1501,9,34,25 and over,Under 2000,1
+197,radio/tv,no checking,<100,1382,6,28,25 and over,Under 2000,0
+198,furniture/equipment,0<=X<200,100<=X<500,951,12,27,25 and over,Under 2000,1
+199,used car,0<=X<200,no known savings,2760,24,36,25 and over,2000 to 4999,0
+200,furniture/equipment,0<=X<200,<100,4297,18,40,25 and over,2000 to 4999,1
+201,education,no checking,500<=X<1000,936,9,52,25 and over,Under 2000,0
+202,new car,<0,<100,1168,12,27,25 and over,Under 2000,0
+203,business,no checking,<100,5117,27,26,25 and over,5000 and over,0
+204,retraining,<0,<100,902,12,21,Under 25,Under 2000,1
+205,new car,no checking,<100,1495,12,38,25 and over,Under 2000,0
+206,used car,<0,<100,10623,30,38,25 and over,5000 and over,0
+207,furniture/equipment,no checking,<100,1935,12,43,25 and over,Under 2000,0
+208,domestic appliance,0<=X<200,<100,1424,12,26,25 and over,Under 2000,0
+209,business,<0,<100,6568,24,21,Under 25,5000 and over,0
+210,used car,no checking,>=1000,1413,12,55,25 and over,Under 2000,0
+211,radio/tv,no checking,no known savings,3074,9,33,25 and over,2000 to 4999,0
+212,radio/tv,no checking,no known savings,3835,36,45,25 and over,2000 to 4999,0
+213,business,<0,<100,5293,27,50,25 and over,5000 and over,1
+214,business,>=200,<100,1908,30,66,25 and over,Under 2000,1
+215,radio/tv,no checking,no known savings,3342,36,51,25 and over,2000 to 4999,0
+216,retraining,0<=X<200,no known savings,932,6,39,25 and over,Under 2000,0
+217,business,<0,<100,3104,18,31,25 and over,2000 to 4999,0
+218,radio/tv,>=200,<100,3913,36,23,Under 25,2000 to 4999,0
+219,furniture/equipment,<0,<100,3021,24,24,Under 25,2000 to 4999,0
+220,new car,no checking,<100,1364,10,64,25 and over,Under 2000,0
+221,radio/tv,0<=X<200,<100,625,12,26,25 and over,Under 2000,0
+222,education,<0,no known savings,1200,12,23,Under 25,Under 2000,0
+223,radio/tv,no checking,<100,707,12,30,25 and over,Under 2000,0
+224,business,no checking,no known savings,2978,24,32,25 and over,2000 to 4999,0
+225,used car,no checking,<100,4657,15,30,25 and over,2000 to 4999,0
+226,repairs,no checking,<100,2613,36,27,25 and over,2000 to 4999,0
+227,radio/tv,0<=X<200,>=1000,10961,48,27,25 and over,5000 and over,1
+228,furniture/equipment,<0,<100,7865,12,53,25 and over,5000 and over,1
+229,radio/tv,no checking,<100,1478,9,22,Under 25,Under 2000,1
+230,furniture/equipment,<0,<100,3149,24,22,Under 25,2000 to 4999,0
+231,radio/tv,>=200,<100,4210,36,26,25 and over,2000 to 4999,1
+232,new car,no checking,500<=X<1000,2507,9,51,25 and over,2000 to 4999,0
+233,radio/tv,no checking,100<=X<500,2141,12,35,25 and over,2000 to 4999,0
+234,radio/tv,0<=X<200,<100,866,18,25,25 and over,Under 2000,0
+235,radio/tv,no checking,<100,1544,4,42,25 and over,Under 2000,0
+236,radio/tv,<0,<100,1823,24,30,25 and over,Under 2000,1
+237,new car,0<=X<200,no known savings,14555,6,23,Under 25,5000 and over,1
+238,business,0<=X<200,100<=X<500,2767,21,61,25 and over,2000 to 4999,1
+239,radio/tv,no checking,<100,1291,12,35,25 and over,Under 2000,0
+240,radio/tv,<0,<100,2522,30,39,25 and over,2000 to 4999,0
+241,new car,<0,no known savings,915,24,29,25 and over,Under 2000,1
+242,radio/tv,no checking,<100,1595,6,51,25 and over,Under 2000,0
+243,used car,<0,<100,4605,48,24,Under 25,2000 to 4999,1
+244,business,no checking,<100,1185,12,27,25 and over,Under 2000,0
+245,retraining,no checking,500<=X<1000,3447,12,35,25 and over,2000 to 4999,0
+246,business,no checking,<100,1258,24,25,25 and over,Under 2000,0
+247,radio/tv,no checking,<100,717,12,52,25 and over,Under 2000,0
+248,new car,no checking,100<=X<500,1204,6,35,25 and over,Under 2000,0
+249,furniture/equipment,>=200,<100,1925,24,26,25 and over,Under 2000,0
+250,radio/tv,no checking,<100,433,18,22,Under 25,Under 2000,1
+251,new car,<0,>=1000,666,6,39,25 and over,Under 2000,0
+252,furniture/equipment,>=200,<100,2251,12,46,25 and over,2000 to 4999,0
+253,new car,0<=X<200,<100,2150,30,24,Under 25,2000 to 4999,1
+254,furniture/equipment,no checking,100<=X<500,4151,24,35,25 and over,2000 to 4999,0
+255,furniture/equipment,0<=X<200,no known savings,2030,9,24,Under 25,2000 to 4999,0
+256,radio/tv,0<=X<200,no known savings,7418,60,27,25 and over,5000 and over,0
+257,radio/tv,no checking,<100,2684,24,35,25 and over,2000 to 4999,0
+258,radio/tv,<0,<100,2149,12,29,25 and over,2000 to 4999,1
+259,used car,no checking,100<=X<500,3812,15,23,Under 25,2000 to 4999,0
+260,radio/tv,no checking,100<=X<500,1154,11,57,25 and over,Under 2000,0
+261,furniture/equipment,<0,<100,1657,12,27,25 and over,Under 2000,0
+262,radio/tv,<0,<100,1603,24,55,25 and over,Under 2000,0
+263,new car,<0,<100,5302,18,36,25 and over,5000 and over,0
+264,education,no checking,<100,2748,12,57,25 and over,2000 to 4999,0
+265,new car,no checking,<100,1231,10,32,25 and over,Under 2000,0
+266,radio/tv,0<=X<200,<100,802,15,37,25 and over,Under 2000,1
+267,business,no checking,no known savings,6304,36,36,25 and over,5000 and over,0
+268,radio/tv,no checking,<100,1533,24,38,25 and over,Under 2000,0
+269,new car,<0,<100,8978,14,45,25 and over,5000 and over,1
+270,radio/tv,no checking,no known savings,999,24,25,25 and over,Under 2000,0
+271,new car,no checking,no known savings,2662,18,32,25 and over,2000 to 4999,0
+272,furniture/equipment,no checking,500<=X<1000,1402,12,37,25 and over,Under 2000,0
+273,new car,0<=X<200,no known savings,12169,48,36,25 and over,5000 and over,0
+274,radio/tv,0<=X<200,<100,3060,48,28,25 and over,2000 to 4999,1
+275,repairs,<0,<100,11998,30,34,25 and over,5000 and over,1
+276,radio/tv,no checking,<100,2697,9,32,25 and over,2000 to 4999,0
+277,radio/tv,no checking,<100,2404,18,26,25 and over,2000 to 4999,0
+278,furniture/equipment,<0,no known savings,1262,12,49,25 and over,Under 2000,0
+279,furniture/equipment,no checking,<100,4611,6,32,25 and over,2000 to 4999,1
+280,radio/tv,no checking,100<=X<500,1901,24,29,25 and over,Under 2000,0
+281,used car,no checking,>=1000,3368,15,23,Under 25,2000 to 4999,0
+282,furniture/equipment,no checking,<100,1574,12,50,25 and over,Under 2000,0
+283,radio/tv,>=200,no known savings,1445,18,49,25 and over,Under 2000,0
+284,furniture/equipment,no checking,no known savings,1520,15,63,25 and over,Under 2000,0
+285,new car,0<=X<200,100<=X<500,3878,24,37,25 and over,2000 to 4999,0
+286,new car,<0,<100,10722,47,35,25 and over,5000 and over,0
+287,used car,<0,<100,4788,48,26,25 and over,2000 to 4999,0
+288,other,0<=X<200,100<=X<500,7582,48,31,25 and over,5000 and over,0
+289,radio/tv,0<=X<200,<100,1092,12,49,25 and over,Under 2000,0
+290,radio/tv,<0,<100,1024,24,48,25 and over,Under 2000,1
+291,business,no checking,<100,1076,12,26,25 and over,Under 2000,0
+292,used car,0<=X<200,<100,9398,36,28,25 and over,5000 and over,1
+293,used car,<0,<100,6419,24,44,25 and over,5000 and over,0
+294,used car,>=200,<100,4796,42,56,25 and over,2000 to 4999,0
+295,business,no checking,no known savings,7629,48,46,25 and over,5000 and over,0
+296,furniture/equipment,0<=X<200,<100,9960,48,26,25 and over,5000 and over,1
+297,used car,no checking,no known savings,4675,12,20,Under 25,2000 to 4999,0
+298,new car,no checking,no known savings,1287,10,45,25 and over,Under 2000,0
+299,furniture/equipment,no checking,<100,2515,18,43,25 and over,2000 to 4999,0
+300,furniture/equipment,0<=X<200,>=1000,2745,21,32,25 and over,2000 to 4999,0
+301,new car,no checking,<100,672,6,54,25 and over,Under 2000,0
+302,radio/tv,0<=X<200,<100,3804,36,42,25 and over,2000 to 4999,1
+303,new car,>=200,no known savings,1344,24,37,25 and over,Under 2000,1
+304,new car,<0,<100,1038,10,49,25 and over,Under 2000,0
+305,new car,no checking,500<=X<1000,10127,48,44,25 and over,5000 and over,1
+306,furniture/equipment,no checking,>=1000,1543,6,33,25 and over,Under 2000,0
+307,used car,no checking,no known savings,4811,30,24,Under 25,2000 to 4999,0
+308,radio/tv,<0,100<=X<500,727,12,33,25 and over,Under 2000,1
+309,furniture/equipment,0<=X<200,<100,1237,8,24,Under 25,Under 2000,1
+310,new car,0<=X<200,<100,276,9,22,Under 25,Under 2000,0
+311,other,0<=X<200,no known savings,5381,48,40,25 and over,5000 and over,0
+312,furniture/equipment,no checking,100<=X<500,5511,24,25,25 and over,5000 and over,0
+313,furniture/equipment,>=200,<100,3749,24,26,25 and over,2000 to 4999,0
+314,new car,0<=X<200,<100,685,12,25,25 and over,Under 2000,1
+315,new car,>=200,no known savings,1494,4,29,25 and over,Under 2000,0
+316,furniture/equipment,<0,<100,2746,36,31,25 and over,2000 to 4999,1
+317,furniture/equipment,<0,<100,708,12,38,25 and over,Under 2000,0
+318,furniture/equipment,0<=X<200,no known savings,4351,24,48,25 and over,2000 to 4999,0
+319,education,no checking,<100,701,12,32,25 and over,Under 2000,0
+320,furniture/equipment,<0,<100,3643,15,27,25 and over,2000 to 4999,0
+321,new car,0<=X<200,<100,4249,30,28,25 and over,2000 to 4999,1
+322,radio/tv,<0,<100,1938,24,32,25 and over,Under 2000,1
+323,used car,<0,<100,2910,24,34,25 and over,2000 to 4999,0
+324,furniture/equipment,<0,>=1000,2659,18,28,25 and over,2000 to 4999,0
+325,new car,no checking,<100,1028,18,36,25 and over,Under 2000,0
+326,new car,<0,<100,3398,8,39,25 and over,2000 to 4999,0
+327,furniture/equipment,no checking,no known savings,5801,12,49,25 and over,5000 and over,0
+328,new car,no checking,>=1000,1525,24,34,25 and over,Under 2000,0
+329,radio/tv,>=200,<100,4473,36,31,25 and over,2000 to 4999,0
+330,radio/tv,0<=X<200,<100,1068,6,28,25 and over,Under 2000,0
+331,used car,<0,<100,6615,24,75,25 and over,5000 and over,0
+332,education,no checking,100<=X<500,1864,18,30,25 and over,Under 2000,1
+333,new car,0<=X<200,100<=X<500,7408,60,24,Under 25,5000 and over,1
+334,used car,no checking,100<=X<500,11590,48,24,Under 25,5000 and over,1
+335,furniture/equipment,<0,<100,4110,24,23,Under 25,2000 to 4999,1
+336,furniture/equipment,<0,<100,3384,6,44,25 and over,2000 to 4999,1
+337,radio/tv,0<=X<200,<100,2101,13,23,Under 25,2000 to 4999,0
+338,domestic appliance,<0,no known savings,1275,15,24,Under 25,Under 2000,1
+339,furniture/equipment,<0,<100,4169,24,28,25 and over,2000 to 4999,0
+340,furniture/equipment,0<=X<200,<100,1521,10,31,25 and over,Under 2000,0
+341,education,0<=X<200,<100,5743,24,24,Under 25,5000 and over,0
+342,furniture/equipment,<0,<100,3599,21,26,25 and over,2000 to 4999,0
+343,radio/tv,0<=X<200,500<=X<1000,3213,18,25,25 and over,2000 to 4999,0
+344,business,0<=X<200,<100,4439,18,33,25 and over,2000 to 4999,0
+345,new car,>=200,<100,3949,10,37,25 and over,2000 to 4999,0
+346,radio/tv,no checking,<100,1459,15,43,25 and over,Under 2000,0
+347,radio/tv,0<=X<200,<100,882,13,23,Under 25,Under 2000,0
+348,radio/tv,0<=X<200,500<=X<1000,3758,24,23,Under 25,2000 to 4999,0
+349,business,no checking,100<=X<500,1743,6,34,25 and over,Under 2000,0
+350,education,0<=X<200,>=1000,1136,9,32,25 and over,Under 2000,1
+351,domestic appliance,no checking,<100,1236,9,23,Under 25,Under 2000,0
+352,furniture/equipment,0<=X<200,<100,959,9,29,25 and over,Under 2000,1
+353,used car,no checking,no known savings,3229,18,38,25 and over,2000 to 4999,0
+354,radio/tv,<0,<100,6199,12,28,25 and over,5000 and over,1
+355,education,no checking,500<=X<1000,727,10,46,25 and over,Under 2000,0
+356,new car,0<=X<200,<100,1246,24,23,Under 25,Under 2000,1
+357,radio/tv,no checking,no known savings,2331,12,49,25 and over,2000 to 4999,0
+358,radio/tv,no checking,<100,4463,36,26,25 and over,2000 to 4999,1
+359,radio/tv,no checking,<100,776,12,28,25 and over,Under 2000,0
+360,furniture/equipment,<0,<100,2406,30,23,Under 25,2000 to 4999,1
+361,education,0<=X<200,no known savings,1239,18,61,25 and over,Under 2000,0
+362,radio/tv,>=200,no known savings,3399,12,37,25 and over,2000 to 4999,0
+363,new car,>=200,<100,2247,12,36,25 and over,2000 to 4999,0
+364,furniture/equipment,no checking,<100,1766,6,21,Under 25,Under 2000,0
+365,furniture/equipment,<0,<100,2473,18,25,25 and over,2000 to 4999,1
+366,business,no checking,<100,1542,12,36,25 and over,Under 2000,0
+367,used car,no checking,<100,3850,18,27,25 and over,2000 to 4999,0
+368,furniture/equipment,<0,<100,3650,18,22,Under 25,2000 to 4999,0
+369,furniture/equipment,<0,<100,3446,36,42,25 and over,2000 to 4999,1
+370,furniture/equipment,0<=X<200,<100,3001,18,40,25 and over,2000 to 4999,0
+371,new car,no checking,no known savings,3079,36,36,25 and over,2000 to 4999,0
+372,radio/tv,no checking,<100,6070,18,33,25 and over,5000 and over,0
+373,furniture/equipment,no checking,<100,2146,10,23,Under 25,2000 to 4999,0
+374,new car,no checking,no known savings,13756,60,63,25 and over,5000 and over,0
+375,other,0<=X<200,100<=X<500,14782,60,60,25 and over,5000 and over,1
+376,business,<0,<100,7685,48,37,25 and over,5000 and over,1
+377,radio/tv,no checking,<100,2320,18,34,25 and over,2000 to 4999,0
+378,radio/tv,no checking,no known savings,846,7,36,25 and over,Under 2000,0
+379,new car,0<=X<200,<100,14318,36,57,25 and over,5000 and over,1
+380,new car,no checking,100<=X<500,362,6,52,25 and over,Under 2000,0
+381,furniture/equipment,<0,no known savings,2212,20,39,25 and over,2000 to 4999,0
+382,used car,0<=X<200,<100,12976,18,38,25 and over,5000 and over,1
+383,new car,no checking,no known savings,1283,22,25,25 and over,Under 2000,0
+384,new car,>=200,<100,1330,12,26,25 and over,Under 2000,0
+385,business,no checking,100<=X<500,4272,30,26,25 and over,2000 to 4999,0
+386,radio/tv,no checking,<100,2238,18,25,25 and over,2000 to 4999,0
+387,radio/tv,no checking,no known savings,1126,18,21,Under 25,Under 2000,0
+388,furniture/equipment,0<=X<200,<100,7374,18,40,25 and over,5000 and over,0
+389,business,0<=X<200,500<=X<1000,2326,15,27,25 and over,2000 to 4999,0
+390,business,no checking,<100,1449,9,27,25 and over,Under 2000,0
+391,new car,no checking,<100,1820,18,30,25 and over,Under 2000,0
+392,furniture/equipment,0<=X<200,>=1000,983,12,19,Under 25,Under 2000,0
+393,new car,<0,<100,3249,36,39,25 and over,2000 to 4999,0
+394,radio/tv,<0,<100,1957,6,31,25 and over,Under 2000,0
+395,furniture/equipment,no checking,<100,2406,9,31,25 and over,2000 to 4999,0
+396,education,0<=X<200,100<=X<500,11760,39,32,25 and over,5000 and over,0
+397,furniture/equipment,<0,<100,2578,12,55,25 and over,2000 to 4999,0
+398,furniture/equipment,<0,<100,2348,36,46,25 and over,2000 to 4999,0
+399,new car,0<=X<200,<100,1223,12,46,25 and over,Under 2000,1
+400,radio/tv,no checking,>=1000,1516,24,43,25 and over,Under 2000,0
+401,radio/tv,no checking,<100,1473,18,39,25 and over,Under 2000,0
+402,business,0<=X<200,no known savings,1887,18,28,25 and over,Under 2000,0
+403,business,no checking,<100,8648,24,27,25 and over,5000 and over,1
+404,new car,no checking,<100,802,14,27,25 and over,Under 2000,0
+405,new car,0<=X<200,no known savings,2899,18,43,25 and over,2000 to 4999,0
+406,radio/tv,0<=X<200,<100,2039,24,22,Under 25,2000 to 4999,1
+407,used car,no checking,no known savings,2197,24,43,25 and over,2000 to 4999,0
+408,radio/tv,<0,<100,1053,15,27,25 and over,Under 2000,0
+409,radio/tv,no checking,500<=X<1000,3235,24,26,25 and over,2000 to 4999,0
+410,new car,>=200,500<=X<1000,939,12,28,25 and over,Under 2000,1
+411,radio/tv,0<=X<200,<100,1967,24,20,Under 25,Under 2000,0
+412,used car,no checking,<100,7253,33,35,25 and over,5000 and over,0
+413,business,no checking,<100,2292,12,42,25 and over,2000 to 4999,1
+414,new car,no checking,500<=X<1000,1597,10,40,25 and over,Under 2000,0
+415,new car,<0,no known savings,1381,24,35,25 and over,Under 2000,1
+416,used car,no checking,<100,5842,36,35,25 and over,5000 and over,0
+417,new car,<0,<100,2579,12,33,25 and over,2000 to 4999,1
+418,education,<0,no known savings,8471,18,23,Under 25,5000 and over,0
+419,new car,no checking,500<=X<1000,2782,21,31,25 and over,2000 to 4999,0
+420,new car,0<=X<200,no known savings,1042,18,33,25 and over,Under 2000,1
+421,new car,no checking,>=1000,3186,15,20,Under 25,2000 to 4999,0
+422,used car,0<=X<200,no known savings,2028,12,30,25 and over,2000 to 4999,0
+423,new car,0<=X<200,<100,958,12,47,25 and over,Under 2000,0
+424,furniture/equipment,no checking,100<=X<500,1591,21,34,25 and over,Under 2000,0
+425,furniture/equipment,0<=X<200,no known savings,2762,12,25,25 and over,2000 to 4999,1
+426,used car,0<=X<200,<100,2779,18,21,Under 25,2000 to 4999,0
+427,radio/tv,no checking,<100,2743,28,29,25 and over,2000 to 4999,0
+428,radio/tv,no checking,>=1000,1149,18,46,25 and over,Under 2000,0
+429,furniture/equipment,no checking,<100,1313,9,20,Under 25,Under 2000,0
+430,repairs,<0,<100,1190,18,55,25 and over,Under 2000,1
+431,business,no checking,<100,3448,5,74,25 and over,2000 to 4999,0
+432,other,0<=X<200,<100,11328,24,29,25 and over,5000 and over,1
+433,furniture/equipment,<0,<100,1872,6,36,25 and over,Under 2000,0
+434,repairs,no checking,<100,2058,24,33,25 and over,2000 to 4999,0
+435,furniture/equipment,<0,<100,2136,9,25,25 and over,2000 to 4999,0
+436,radio/tv,0<=X<200,no known savings,1484,12,25,25 and over,Under 2000,1
+437,repairs,no checking,500<=X<1000,660,6,23,Under 25,Under 2000,0
+438,new car,no checking,>=1000,1287,24,37,25 and over,Under 2000,0
+439,repairs,<0,<100,3394,42,65,25 and over,2000 to 4999,0
+440,business,>=200,<100,609,12,26,25 and over,Under 2000,1
+441,new car,no checking,<100,1884,12,39,25 and over,Under 2000,0
+442,furniture/equipment,<0,<100,1620,12,30,25 and over,Under 2000,0
+443,other,0<=X<200,<100,2629,20,29,25 and over,2000 to 4999,0
+444,education,no checking,<100,719,12,41,25 and over,Under 2000,1
+445,furniture/equipment,0<=X<200,<100,5096,48,30,25 and over,5000 and over,1
+446,education,no checking,no known savings,1244,9,41,25 and over,Under 2000,0
+447,new car,<0,<100,1842,36,34,25 and over,Under 2000,1
+448,radio/tv,0<=X<200,<100,2576,7,35,25 and over,2000 to 4999,0
+449,furniture/equipment,>=200,no known savings,1424,12,55,25 and over,Under 2000,0
+450,repairs,0<=X<200,>=1000,1512,15,61,25 and over,Under 2000,1
+451,used car,no checking,no known savings,11054,36,30,25 and over,5000 and over,0
+452,radio/tv,no checking,<100,518,6,29,25 and over,Under 2000,0
+453,furniture/equipment,no checking,<100,2759,12,34,25 and over,2000 to 4999,0
+454,used car,no checking,<100,2670,24,35,25 and over,2000 to 4999,0
+455,new car,<0,<100,4817,24,31,25 and over,2000 to 4999,1
+456,used car,no checking,<100,2679,24,29,25 and over,2000 to 4999,0
+457,new car,<0,<100,3905,11,36,25 and over,2000 to 4999,0
+458,used car,<0,<100,3386,12,35,25 and over,2000 to 4999,1
+459,domestic appliance,<0,<100,343,6,27,25 and over,Under 2000,0
+460,radio/tv,no checking,<100,4594,18,32,25 and over,2000 to 4999,0
+461,furniture/equipment,<0,<100,3620,36,37,25 and over,2000 to 4999,0
+462,new car,<0,<100,1721,15,36,25 and over,Under 2000,0
+463,furniture/equipment,0<=X<200,<100,3017,12,34,25 and over,2000 to 4999,0
+464,retraining,0<=X<200,no known savings,754,12,38,25 and over,Under 2000,0
+465,business,no checking,<100,1950,18,34,25 and over,Under 2000,0
+466,used car,<0,<100,2924,24,63,25 and over,2000 to 4999,0
+467,radio/tv,<0,<100,1659,24,29,25 and over,Under 2000,1
+468,radio/tv,no checking,no known savings,7238,48,32,25 and over,5000 and over,0
+469,business,no checking,<100,2764,33,26,25 and over,2000 to 4999,0
+470,used car,no checking,<100,4679,24,35,25 and over,2000 to 4999,0
+471,radio/tv,0<=X<200,100<=X<500,3092,24,22,Under 25,2000 to 4999,1
+472,education,<0,<100,448,6,23,Under 25,Under 2000,1
+473,new car,<0,<100,654,9,28,25 and over,Under 2000,1
+474,retraining,no checking,no known savings,1238,6,36,25 and over,Under 2000,0
+475,radio/tv,0<=X<200,<100,1245,18,33,25 and over,Under 2000,1
+476,furniture/equipment,<0,<100,3114,18,26,25 and over,2000 to 4999,1
+477,used car,no checking,500<=X<1000,2569,39,24,Under 25,2000 to 4999,0
+478,radio/tv,>=200,<100,5152,24,25,25 and over,5000 and over,0
+479,business,0<=X<200,100<=X<500,1037,12,39,25 and over,Under 2000,0
+480,furniture/equipment,<0,<100,1478,15,44,25 and over,Under 2000,0
+481,radio/tv,0<=X<200,<100,3573,12,23,Under 25,2000 to 4999,0
+482,new car,0<=X<200,<100,1201,24,26,25 and over,Under 2000,0
+483,furniture/equipment,<0,>=1000,3622,30,57,25 and over,2000 to 4999,0
+484,furniture/equipment,no checking,>=1000,960,15,30,25 and over,Under 2000,0
+485,new car,no checking,500<=X<1000,1163,12,44,25 and over,Under 2000,0
+486,new car,0<=X<200,<100,1209,6,47,25 and over,Under 2000,1
+487,radio/tv,no checking,<100,3077,12,52,25 and over,2000 to 4999,0
+488,new car,no checking,<100,3757,24,62,25 and over,2000 to 4999,0
+489,new car,no checking,100<=X<500,1418,10,35,25 and over,Under 2000,0
+490,new car,no checking,<100,3518,6,26,25 and over,2000 to 4999,0
+491,radio/tv,no checking,<100,1934,12,26,25 and over,Under 2000,0
+492,business,0<=X<200,<100,8318,27,42,25 and over,5000 and over,1
+493,radio/tv,no checking,100<=X<500,1237,6,27,25 and over,Under 2000,0
+494,radio/tv,0<=X<200,no known savings,368,6,38,25 and over,Under 2000,0
+495,new car,<0,<100,2122,12,39,25 and over,2000 to 4999,0
+496,furniture/equipment,<0,no known savings,2996,24,20,Under 25,2000 to 4999,1
+497,furniture/equipment,0<=X<200,100<=X<500,9034,36,29,25 and over,5000 and over,1
+498,furniture/equipment,no checking,<100,1585,24,40,25 and over,Under 2000,0
+499,radio/tv,0<=X<200,<100,1301,18,32,25 and over,Under 2000,0
+500,new car,>=200,100<=X<500,1323,6,28,25 and over,Under 2000,0
+501,new car,<0,<100,3123,24,27,25 and over,2000 to 4999,1
+502,used car,<0,<100,5493,36,42,25 and over,5000 and over,0
+503,radio/tv,>=200,100<=X<500,1126,9,49,25 and over,Under 2000,0
+504,radio/tv,0<=X<200,100<=X<500,1216,24,38,25 and over,Under 2000,1
+505,new car,<0,<100,1207,24,24,Under 25,Under 2000,1
+506,new car,no checking,no known savings,1309,10,27,25 and over,Under 2000,1
+507,used car,>=200,500<=X<1000,2360,15,36,25 and over,2000 to 4999,0
+508,new car,0<=X<200,100<=X<500,6850,15,34,25 and over,5000 and over,1
+509,radio/tv,no checking,<100,1413,24,28,25 and over,Under 2000,0
+510,used car,no checking,100<=X<500,8588,39,45,25 and over,5000 and over,0
+511,new car,<0,<100,759,12,26,25 and over,Under 2000,1
+512,used car,no checking,<100,4686,36,32,25 and over,2000 to 4999,0
+513,business,>=200,<100,2687,15,26,25 and over,2000 to 4999,0
+514,radio/tv,0<=X<200,<100,585,12,20,Under 25,Under 2000,0
+515,new car,no checking,no known savings,2255,24,54,25 and over,2000 to 4999,0
+516,new car,<0,<100,609,6,37,25 and over,Under 2000,0
+517,new car,<0,<100,1361,6,40,25 and over,Under 2000,0
+518,furniture/equipment,no checking,<100,7127,36,23,Under 25,5000 and over,1
+519,new car,<0,100<=X<500,1203,6,43,25 and over,Under 2000,0
+520,radio/tv,no checking,no known savings,700,6,36,25 and over,Under 2000,0
+521,repairs,no checking,<100,5507,24,44,25 and over,5000 and over,0
+522,radio/tv,<0,<100,3190,18,24,Under 25,2000 to 4999,1
+523,furniture/equipment,<0,<100,7119,48,53,25 and over,5000 and over,1
+524,used car,no checking,100<=X<500,3488,24,23,Under 25,2000 to 4999,0
+525,radio/tv,0<=X<200,<100,1113,18,26,25 and over,Under 2000,0
+526,used car,0<=X<200,<100,7966,26,30,25 and over,5000 and over,0
+527,education,no checking,100<=X<500,1532,15,31,25 and over,Under 2000,0
+528,radio/tv,no checking,<100,1503,4,42,25 and over,Under 2000,0
+529,radio/tv,<0,<100,2302,36,31,25 and over,2000 to 4999,1
+530,new car,<0,<100,662,6,41,25 and over,Under 2000,0
+531,education,0<=X<200,<100,2273,36,32,25 and over,2000 to 4999,0
+532,new car,0<=X<200,100<=X<500,2631,15,28,25 and over,2000 to 4999,1
+533,used car,no checking,<100,1503,12,41,25 and over,Under 2000,0
+534,radio/tv,no checking,100<=X<500,1311,24,26,25 and over,Under 2000,0
+535,radio/tv,no checking,no known savings,3105,24,25,25 and over,2000 to 4999,0
+536,education,>=200,<100,2319,21,33,25 and over,2000 to 4999,1
+537,new car,<0,no known savings,1374,6,75,25 and over,Under 2000,0
+538,furniture/equipment,0<=X<200,<100,3612,18,37,25 and over,2000 to 4999,0
+539,new car,<0,<100,7763,48,42,25 and over,5000 and over,1
+540,furniture/equipment,>=200,<100,3049,18,45,25 and over,2000 to 4999,0
+541,radio/tv,0<=X<200,<100,1534,12,23,Under 25,Under 2000,1
+542,new car,no checking,<100,2032,24,60,25 and over,2000 to 4999,0
+543,furniture/equipment,<0,no known savings,6350,30,31,25 and over,5000 and over,1
+544,furniture/equipment,>=200,<100,2864,18,34,25 and over,2000 to 4999,1
+545,new car,no checking,<100,1255,12,61,25 and over,Under 2000,0
+546,new car,<0,<100,1333,24,43,25 and over,Under 2000,1
+547,new car,no checking,<100,2022,24,37,25 and over,2000 to 4999,0
+548,radio/tv,no checking,<100,1552,24,32,25 and over,Under 2000,0
+549,radio/tv,<0,<100,626,12,24,Under 25,Under 2000,1
+550,used car,no checking,no known savings,8858,48,35,25 and over,5000 and over,0
+551,repairs,no checking,no known savings,996,12,23,Under 25,Under 2000,0
+552,radio/tv,no checking,500<=X<1000,1750,6,45,25 and over,Under 2000,0
+553,radio/tv,<0,<100,6999,48,34,25 and over,5000 and over,1
+554,new car,0<=X<200,100<=X<500,1995,12,27,25 and over,Under 2000,0
+555,education,0<=X<200,<100,1199,9,67,25 and over,Under 2000,0
+556,radio/tv,0<=X<200,<100,1331,12,22,Under 25,Under 2000,1
+557,new car,0<=X<200,100<=X<500,2278,18,28,25 and over,2000 to 4999,1
+558,new car,no checking,no known savings,5003,21,29,25 and over,5000 and over,1
+559,furniture/equipment,<0,<100,3552,24,27,25 and over,2000 to 4999,1
+560,furniture/equipment,0<=X<200,<100,1928,18,31,25 and over,Under 2000,1
+561,used car,<0,no known savings,2964,24,49,25 and over,2000 to 4999,0
+562,radio/tv,<0,<100,1546,24,24,Under 25,Under 2000,1
+563,radio/tv,>=200,<100,683,6,29,25 and over,Under 2000,0
+564,new car,0<=X<200,no known savings,12389,36,37,25 and over,5000 and over,1
+565,business,0<=X<200,no known savings,4712,24,37,25 and over,2000 to 4999,0
+566,radio/tv,0<=X<200,100<=X<500,1553,24,23,Under 25,Under 2000,0
+567,new car,<0,<100,1372,12,36,25 and over,Under 2000,1
+568,radio/tv,no checking,>=1000,2578,24,34,25 and over,2000 to 4999,0
+569,radio/tv,0<=X<200,no known savings,3979,48,41,25 and over,2000 to 4999,0
+570,radio/tv,<0,<100,6758,48,31,25 and over,5000 and over,1
+571,furniture/equipment,<0,<100,3234,24,23,Under 25,2000 to 4999,1
+572,radio/tv,no checking,<100,5954,30,38,25 and over,5000 and over,0
+573,used car,no checking,no known savings,5433,24,26,25 and over,5000 and over,0
+574,business,<0,<100,806,15,22,Under 25,Under 2000,0
+575,radio/tv,0<=X<200,<100,1082,9,27,25 and over,Under 2000,0
+576,furniture/equipment,no checking,<100,2788,15,24,Under 25,2000 to 4999,0
+577,radio/tv,0<=X<200,<100,2930,12,27,25 and over,2000 to 4999,0
+578,education,no checking,no known savings,1927,24,33,25 and over,Under 2000,0
+579,new car,0<=X<200,<100,2820,36,27,25 and over,2000 to 4999,1
+580,retraining,no checking,<100,937,24,27,25 and over,Under 2000,0
+581,new car,0<=X<200,<100,1056,18,30,25 and over,Under 2000,1
+582,new car,0<=X<200,<100,3124,12,49,25 and over,2000 to 4999,0
+583,furniture/equipment,no checking,<100,1388,9,26,25 and over,Under 2000,0
+584,repairs,0<=X<200,<100,2384,36,33,25 and over,2000 to 4999,1
+585,new car,no checking,no known savings,2133,12,52,25 and over,2000 to 4999,0
+586,furniture/equipment,<0,<100,2039,18,20,Under 25,2000 to 4999,1
+587,new car,<0,<100,2799,9,36,25 and over,2000 to 4999,0
+588,furniture/equipment,<0,<100,1289,12,21,Under 25,Under 2000,0
+589,domestic appliance,<0,<100,1217,18,47,25 and over,Under 2000,1
+590,furniture/equipment,<0,<100,2246,12,60,25 and over,2000 to 4999,1
+591,radio/tv,<0,<100,385,12,58,25 and over,Under 2000,0
+592,new car,0<=X<200,no known savings,1965,24,42,25 and over,Under 2000,0
+593,business,no checking,>=1000,1572,21,36,25 and over,Under 2000,0
+594,new car,0<=X<200,<100,2718,24,20,Under 25,2000 to 4999,1
+595,other,<0,no known savings,1358,24,40,25 and over,Under 2000,1
+596,new car,0<=X<200,100<=X<500,931,6,32,25 and over,Under 2000,1
+597,new car,<0,<100,1442,24,23,Under 25,Under 2000,1
+598,business,0<=X<200,<100,4241,24,36,25 and over,2000 to 4999,1
+599,new car,no checking,<100,2775,18,31,25 and over,2000 to 4999,1
+600,business,no checking,<100,3863,24,32,25 and over,2000 to 4999,0
+601,radio/tv,0<=X<200,<100,2329,7,45,25 and over,2000 to 4999,0
+602,furniture/equipment,0<=X<200,<100,918,9,30,25 and over,Under 2000,1
+603,education,0<=X<200,<100,1837,24,34,25 and over,Under 2000,1
+604,furniture/equipment,no checking,<100,3349,36,28,25 and over,2000 to 4999,1
+605,furniture/equipment,>=200,<100,1275,10,23,Under 25,Under 2000,0
+606,furniture/equipment,<0,500<=X<1000,2828,24,22,Under 25,2000 to 4999,0
+607,business,no checking,<100,4526,24,74,25 and over,2000 to 4999,0
+608,radio/tv,0<=X<200,100<=X<500,2671,36,50,25 and over,2000 to 4999,1
+609,radio/tv,no checking,<100,2051,18,33,25 and over,2000 to 4999,0
+610,used car,no checking,no known savings,1300,15,45,25 and over,Under 2000,0
+611,domestic appliance,<0,100<=X<500,741,12,22,Under 25,Under 2000,1
+612,new car,>=200,100<=X<500,1240,10,48,25 and over,Under 2000,1
+613,radio/tv,<0,>=1000,3357,21,29,25 and over,2000 to 4999,0
+614,used car,<0,<100,3632,24,22,Under 25,2000 to 4999,0
+615,furniture/equipment,no checking,<100,1808,18,22,Under 25,Under 2000,1
+616,business,0<=X<200,no known savings,12204,48,48,25 and over,5000 and over,0
+617,radio/tv,0<=X<200,no known savings,9157,60,27,25 and over,5000 and over,0
+618,new car,<0,<100,3676,6,37,25 and over,2000 to 4999,0
+619,furniture/equipment,0<=X<200,100<=X<500,3441,30,21,Under 25,2000 to 4999,1
+620,new car,no checking,<100,640,12,49,25 and over,Under 2000,0
+621,business,0<=X<200,<100,3652,21,27,25 and over,2000 to 4999,0
+622,new car,no checking,<100,1530,18,32,25 and over,Under 2000,1
+623,business,no checking,no known savings,3914,48,38,25 and over,2000 to 4999,1
+624,furniture/equipment,<0,<100,1858,12,22,Under 25,Under 2000,0
+625,radio/tv,<0,<100,2600,18,65,25 and over,2000 to 4999,1
+626,radio/tv,no checking,no known savings,1979,15,35,25 and over,Under 2000,0
+627,furniture/equipment,>=200,<100,2116,6,41,25 and over,2000 to 4999,0
+628,new car,0<=X<200,100<=X<500,1437,9,29,25 and over,Under 2000,1
+629,furniture/equipment,no checking,500<=X<1000,4042,42,36,25 and over,2000 to 4999,0
+630,education,no checking,no known savings,3832,9,64,25 and over,2000 to 4999,0
+631,radio/tv,<0,<100,3660,24,28,25 and over,2000 to 4999,0
+632,furniture/equipment,<0,<100,1553,18,44,25 and over,Under 2000,1
+633,radio/tv,0<=X<200,no known savings,1444,15,23,Under 25,Under 2000,0
+634,furniture/equipment,no checking,<100,1980,9,19,Under 25,Under 2000,1
+635,new car,0<=X<200,<100,1355,24,25,25 and over,Under 2000,1
+636,education,no checking,<100,1393,12,47,25 and over,Under 2000,0
+637,radio/tv,no checking,500<=X<1000,1376,24,28,25 and over,Under 2000,0
+638,radio/tv,no checking,<100,15653,60,21,Under 25,5000 and over,0
+639,radio/tv,no checking,<100,1493,12,34,25 and over,Under 2000,0
+640,radio/tv,<0,<100,4370,42,26,25 and over,2000 to 4999,1
+641,education,<0,<100,750,18,27,25 and over,Under 2000,1
+642,repairs,0<=X<200,<100,1308,15,38,25 and over,Under 2000,0
+643,education,no checking,100<=X<500,4623,15,40,25 and over,2000 to 4999,1
+644,radio/tv,no checking,<100,1851,24,33,25 and over,Under 2000,0
+645,radio/tv,<0,<100,1880,18,32,25 and over,Under 2000,0
+646,business,no checking,no known savings,7980,36,27,25 and over,5000 and over,1
+647,furniture/equipment,<0,<100,4583,30,32,25 and over,2000 to 4999,0
+648,new car,no checking,500<=X<1000,1386,12,26,25 and over,Under 2000,1
+649,new car,>=200,<100,947,24,38,25 and over,Under 2000,1
+650,education,<0,<100,684,12,40,25 and over,Under 2000,1
+651,education,<0,<100,7476,48,50,25 and over,5000 and over,0
+652,furniture/equipment,0<=X<200,<100,1922,12,37,25 and over,Under 2000,1
+653,new car,<0,<100,2303,24,45,25 and over,2000 to 4999,1
+654,new car,0<=X<200,100<=X<500,8086,36,42,25 and over,5000 and over,1
+655,used car,no checking,<100,2346,24,35,25 and over,2000 to 4999,0
+656,new car,<0,<100,3973,14,22,Under 25,2000 to 4999,0
+657,new car,0<=X<200,<100,888,12,41,25 and over,Under 2000,1
+658,radio/tv,no checking,no known savings,10222,48,37,25 and over,5000 and over,0
+659,business,0<=X<200,<100,4221,30,28,25 and over,2000 to 4999,0
+660,furniture/equipment,0<=X<200,<100,6361,18,41,25 and over,5000 and over,0
+661,radio/tv,>=200,<100,1297,12,23,Under 25,Under 2000,0
+662,new car,<0,no known savings,900,12,23,Under 25,Under 2000,1
+663,furniture/equipment,no checking,<100,2241,21,50,25 and over,2000 to 4999,0
+664,furniture/equipment,0<=X<200,<100,1050,6,35,25 and over,Under 2000,0
+665,education,>=200,<100,1047,6,50,25 and over,Under 2000,0
+666,other,no checking,<100,6314,24,27,25 and over,5000 and over,0
+667,furniture/equipment,0<=X<200,>=1000,3496,30,34,25 and over,2000 to 4999,0
+668,business,no checking,<100,3609,48,27,25 and over,2000 to 4999,0
+669,new car,<0,<100,4843,12,43,25 and over,2000 to 4999,1
+670,radio/tv,>=200,<100,3017,30,47,25 and over,2000 to 4999,0
+671,business,no checking,100<=X<500,4139,24,27,25 and over,2000 to 4999,0
+672,business,no checking,100<=X<500,5742,36,31,25 and over,5000 and over,0
+673,new car,no checking,<100,10366,60,42,25 and over,5000 and over,0
+674,new car,no checking,500<=X<1000,2080,6,24,Under 25,2000 to 4999,0
+675,business,no checking,500<=X<1000,2580,21,41,25 and over,2000 to 4999,1
+676,radio/tv,no checking,<100,4530,30,26,25 and over,2000 to 4999,0
+677,furniture/equipment,no checking,<100,5150,24,33,25 and over,5000 and over,0
+678,radio/tv,0<=X<200,100<=X<500,5595,72,24,Under 25,5000 and over,1
+679,radio/tv,<0,<100,2384,24,64,25 and over,2000 to 4999,0
+680,radio/tv,no checking,<100,1453,18,26,25 and over,Under 2000,0
+681,education,no checking,<100,1538,6,56,25 and over,Under 2000,0
+682,radio/tv,no checking,no known savings,2279,12,37,25 and over,2000 to 4999,0
+683,radio/tv,no checking,<100,1478,15,33,25 and over,Under 2000,0
+684,radio/tv,no checking,<100,5103,24,47,25 and over,5000 and over,0
+685,business,0<=X<200,100<=X<500,9857,36,31,25 and over,5000 and over,0
+686,new car,no checking,no known savings,6527,60,34,25 and over,5000 and over,0
+687,radio/tv,>=200,no known savings,1347,10,27,25 and over,Under 2000,0
+688,new car,0<=X<200,100<=X<500,2862,36,30,25 and over,2000 to 4999,0
+689,radio/tv,no checking,100<=X<500,2753,9,35,25 and over,2000 to 4999,0
+690,new car,<0,>=1000,3651,12,31,25 and over,2000 to 4999,0
+691,furniture/equipment,<0,<100,975,15,25,25 and over,Under 2000,0
+692,repairs,0<=X<200,100<=X<500,2631,15,25,25 and over,2000 to 4999,0
+693,radio/tv,0<=X<200,100<=X<500,2896,24,29,25 and over,2000 to 4999,0
+694,new car,<0,no known savings,4716,6,44,25 and over,2000 to 4999,0
+695,radio/tv,no checking,<100,2284,24,28,25 and over,2000 to 4999,0
+696,used car,no checking,500<=X<1000,1236,6,50,25 and over,Under 2000,0
+697,radio/tv,0<=X<200,<100,1103,12,29,25 and over,Under 2000,0
+698,new car,no checking,<100,926,12,38,25 and over,Under 2000,0
+699,radio/tv,no checking,<100,1800,18,24,Under 25,Under 2000,0
+700,education,>=200,<100,1905,15,40,25 and over,Under 2000,0
+701,furniture/equipment,no checking,500<=X<1000,1123,12,29,25 and over,Under 2000,1
+702,used car,<0,<100,6331,48,46,25 and over,5000 and over,1
+703,radio/tv,>=200,100<=X<500,1377,24,47,25 and over,Under 2000,0
+704,business,0<=X<200,100<=X<500,2503,30,41,25 and over,2000 to 4999,0
+705,business,0<=X<200,<100,2528,27,32,25 and over,2000 to 4999,0
+706,new car,no checking,500<=X<1000,5324,15,35,25 and over,5000 and over,0
+707,new car,0<=X<200,100<=X<500,6560,48,24,Under 25,5000 and over,1
+708,furniture/equipment,0<=X<200,<100,2969,12,25,25 and over,2000 to 4999,1
+709,radio/tv,0<=X<200,<100,1206,9,25,25 and over,Under 2000,0
+710,radio/tv,0<=X<200,<100,2118,9,37,25 and over,2000 to 4999,0
+711,radio/tv,no checking,500<=X<1000,629,18,32,25 and over,Under 2000,0
+712,education,<0,<100,1198,6,35,25 and over,Under 2000,1
+713,used car,no checking,no known savings,2476,21,46,25 and over,2000 to 4999,0
+714,radio/tv,<0,<100,1138,9,25,25 and over,Under 2000,0
+715,new car,0<=X<200,<100,14027,60,27,25 and over,5000 and over,1
+716,used car,no checking,no known savings,7596,30,63,25 and over,5000 and over,0
+717,radio/tv,no checking,no known savings,3077,30,40,25 and over,2000 to 4999,0
+718,radio/tv,no checking,<100,1505,18,32,25 and over,Under 2000,0
+719,radio/tv,>=200,no known savings,3148,24,31,25 and over,2000 to 4999,0
+720,used car,0<=X<200,100<=X<500,6148,20,31,25 and over,5000 and over,0
+721,radio/tv,>=200,<100,1337,9,34,25 and over,Under 2000,1
+722,education,0<=X<200,>=1000,433,6,24,Under 25,Under 2000,1
+723,new car,<0,<100,1228,12,24,Under 25,Under 2000,1
+724,radio/tv,0<=X<200,500<=X<1000,790,9,66,25 and over,Under 2000,0
+725,new car,no checking,<100,2570,27,21,Under 25,2000 to 4999,1
+726,new car,no checking,>=1000,250,6,41,25 and over,Under 2000,0
+727,radio/tv,no checking,500<=X<1000,1316,15,47,25 and over,Under 2000,0
+728,radio/tv,<0,<100,1882,18,25,25 and over,Under 2000,1
+729,business,0<=X<200,<100,6416,48,59,25 and over,5000 and over,1
+730,business,>=200,>=1000,1275,24,36,25 and over,Under 2000,0
+731,radio/tv,0<=X<200,<100,6403,24,33,25 and over,5000 and over,0
+732,radio/tv,<0,<100,1987,24,21,Under 25,Under 2000,1
+733,radio/tv,0<=X<200,<100,760,8,44,25 and over,Under 2000,0
+734,used car,no checking,>=1000,2603,24,28,25 and over,2000 to 4999,0
+735,new car,no checking,<100,3380,4,37,25 and over,2000 to 4999,0
+736,domestic appliance,0<=X<200,no known savings,3990,36,29,25 and over,2000 to 4999,0
+737,used car,0<=X<200,<100,11560,24,23,Under 25,5000 and over,1
+738,new car,<0,100<=X<500,4380,18,35,25 and over,2000 to 4999,0
+739,new car,no checking,<100,6761,6,45,25 and over,5000 and over,0
+740,business,0<=X<200,100<=X<500,4280,30,26,25 and over,2000 to 4999,1
+741,new car,<0,100<=X<500,2325,24,32,25 and over,2000 to 4999,0
+742,radio/tv,0<=X<200,<100,1048,10,23,Under 25,Under 2000,0
+743,radio/tv,no checking,no known savings,3160,21,41,25 and over,2000 to 4999,0
+744,furniture/equipment,<0,500<=X<1000,2483,24,22,Under 25,2000 to 4999,0
+745,furniture/equipment,<0,no known savings,14179,39,30,25 and over,5000 and over,0
+746,business,<0,<100,1797,13,28,25 and over,Under 2000,0
+747,new car,<0,<100,2511,15,23,Under 25,2000 to 4999,0
+748,new car,<0,<100,1274,12,37,25 and over,Under 2000,1
+749,used car,no checking,no known savings,5248,21,26,25 and over,5000 and over,0
+750,used car,no checking,<100,3029,15,33,25 and over,2000 to 4999,0
+751,furniture/equipment,<0,<100,428,6,49,25 and over,Under 2000,0
+752,new car,<0,<100,976,18,23,Under 25,Under 2000,1
+753,business,0<=X<200,100<=X<500,841,12,23,Under 25,Under 2000,0
+754,radio/tv,no checking,<100,5771,30,25,25 and over,5000 and over,0
+755,repairs,no checking,>=1000,1555,12,55,25 and over,Under 2000,1
+756,new car,<0,no known savings,1285,24,32,25 and over,Under 2000,1
+757,new car,>=200,<100,1299,6,74,25 and over,Under 2000,0
+758,radio/tv,>=200,no known savings,1271,15,39,25 and over,Under 2000,1
+759,new car,no checking,<100,1393,24,31,25 and over,Under 2000,0
+760,new car,<0,<100,691,12,35,25 and over,Under 2000,1
+761,new car,no checking,no known savings,5045,15,59,25 and over,5000 and over,0
+762,furniture/equipment,<0,<100,2124,18,24,Under 25,2000 to 4999,1
+763,radio/tv,<0,<100,2214,12,24,Under 25,2000 to 4999,0
+764,new car,no checking,no known savings,12680,21,30,25 and over,5000 and over,1
+765,new car,no checking,100<=X<500,2463,24,27,25 and over,2000 to 4999,0
+766,radio/tv,0<=X<200,<100,1155,12,40,25 and over,Under 2000,0
+767,furniture/equipment,<0,<100,3108,30,31,25 and over,2000 to 4999,1
+768,used car,no checking,no known savings,2901,10,31,25 and over,2000 to 4999,0
+769,furniture/equipment,0<=X<200,<100,3617,12,28,25 and over,2000 to 4999,0
+770,radio/tv,no checking,<100,1655,12,63,25 and over,Under 2000,0
+771,used car,<0,no known savings,2812,24,26,25 and over,2000 to 4999,0
+772,education,<0,<100,8065,36,25,25 and over,5000 and over,1
+773,used car,no checking,<100,3275,21,36,25 and over,2000 to 4999,0
+774,radio/tv,no checking,100<=X<500,2223,24,52,25 and over,2000 to 4999,0
+775,new car,>=200,500<=X<1000,1480,12,66,25 and over,Under 2000,0
+776,new car,<0,no known savings,1371,24,25,25 and over,Under 2000,1
+777,new car,no checking,<100,3535,36,37,25 and over,2000 to 4999,0
+778,radio/tv,<0,<100,3509,18,25,25 and over,2000 to 4999,0
+779,used car,no checking,>=1000,5711,36,38,25 and over,5000 and over,0
+780,repairs,0<=X<200,<100,3872,18,67,25 and over,2000 to 4999,0
+781,radio/tv,0<=X<200,<100,4933,39,25,25 and over,2000 to 4999,1
+782,new car,no checking,>=1000,1940,24,60,25 and over,Under 2000,0
+783,retraining,0<=X<200,<100,1410,12,31,25 and over,Under 2000,0
+784,new car,0<=X<200,100<=X<500,836,12,23,Under 25,Under 2000,1
+785,used car,0<=X<200,no known savings,6468,20,60,25 and over,5000 and over,0
+786,business,0<=X<200,>=1000,1941,18,35,25 and over,Under 2000,0
+787,radio/tv,no checking,500<=X<1000,2675,22,40,25 and over,2000 to 4999,0
+788,used car,no checking,no known savings,2751,48,38,25 and over,2000 to 4999,0
+789,education,0<=X<200,<100,6224,48,50,25 and over,5000 and over,1
+790,education,<0,<100,5998,40,27,25 and over,5000 and over,1
+791,business,0<=X<200,<100,1188,21,39,25 and over,Under 2000,1
+792,used car,no checking,no known savings,6313,24,41,25 and over,5000 and over,0
+793,furniture/equipment,no checking,no known savings,1221,6,27,25 and over,Under 2000,0
+794,furniture/equipment,>=200,<100,2892,24,51,25 and over,2000 to 4999,0
+795,furniture/equipment,no checking,500<=X<1000,3062,24,32,25 and over,2000 to 4999,0
+796,furniture/equipment,no checking,100<=X<500,2301,9,22,Under 25,2000 to 4999,0
+797,used car,<0,no known savings,7511,18,51,25 and over,5000 and over,1
+798,furniture/equipment,no checking,<100,1258,12,22,Under 25,Under 2000,0
+799,new car,no checking,no known savings,717,24,54,25 and over,Under 2000,0
+800,new car,0<=X<200,no known savings,1549,9,35,25 and over,Under 2000,0
+801,education,no checking,<100,1597,24,54,25 and over,Under 2000,0
+802,radio/tv,0<=X<200,<100,1795,18,48,25 and over,Under 2000,0
+803,furniture/equipment,<0,<100,4272,20,24,Under 25,2000 to 4999,0
+804,radio/tv,no checking,no known savings,976,12,35,25 and over,Under 2000,0
+805,new car,0<=X<200,no known savings,7472,12,24,Under 25,5000 and over,0
+806,new car,<0,<100,9271,36,24,Under 25,5000 and over,1
+807,radio/tv,0<=X<200,<100,590,6,26,25 and over,Under 2000,0
+808,radio/tv,no checking,no known savings,930,12,65,25 and over,Under 2000,0
+809,used car,0<=X<200,<100,9283,42,55,25 and over,5000 and over,0
+810,new car,0<=X<200,<100,1778,15,26,25 and over,Under 2000,1
+811,business,0<=X<200,<100,907,8,26,25 and over,Under 2000,0
+812,radio/tv,0<=X<200,<100,484,6,28,25 and over,Under 2000,0
+813,used car,<0,<100,9629,36,24,Under 25,5000 and over,1
+814,domestic appliance,<0,<100,3051,48,54,25 and over,2000 to 4999,1
+815,new car,<0,<100,3931,48,46,25 and over,2000 to 4999,1
+816,new car,0<=X<200,<100,7432,36,54,25 and over,5000 and over,0
+817,domestic appliance,no checking,500<=X<1000,1338,6,62,25 and over,Under 2000,0
+818,radio/tv,no checking,<100,1554,6,24,Under 25,Under 2000,0
+819,other,<0,<100,15857,36,43,25 and over,5000 and over,0
+820,radio/tv,<0,<100,1345,18,26,25 and over,Under 2000,1
+821,new car,no checking,<100,1101,12,27,25 and over,Under 2000,0
+822,radio/tv,>=200,<100,3016,12,24,Under 25,2000 to 4999,0
+823,furniture/equipment,<0,<100,2712,36,41,25 and over,2000 to 4999,1
+824,new car,<0,<100,731,8,47,25 and over,Under 2000,0
+825,furniture/equipment,no checking,<100,3780,18,35,25 and over,2000 to 4999,0
+826,new car,<0,<100,1602,21,30,25 and over,Under 2000,0
+827,new car,<0,<100,3966,18,33,25 and over,2000 to 4999,1
+828,business,no checking,<100,4165,18,36,25 and over,2000 to 4999,1
+829,used car,<0,no known savings,8335,36,47,25 and over,5000 and over,1
+830,business,0<=X<200,no known savings,6681,48,38,25 and over,5000 and over,0
+831,business,no checking,500<=X<1000,2375,24,44,25 and over,2000 to 4999,0
+832,new car,<0,<100,1216,18,23,Under 25,Under 2000,1
+833,business,<0,<100,11816,45,29,25 and over,5000 and over,1
+834,radio/tv,0<=X<200,no known savings,5084,24,42,25 and over,5000 and over,0
+835,radio/tv,>=200,<100,2327,15,25,25 and over,2000 to 4999,1
+836,new car,<0,<100,1082,12,48,25 and over,Under 2000,1
+837,radio/tv,no checking,no known savings,886,12,21,Under 25,Under 2000,0
+838,furniture/equipment,no checking,<100,601,4,23,Under 25,Under 2000,0
+839,used car,<0,<100,2957,24,63,25 and over,2000 to 4999,0
+840,radio/tv,no checking,<100,2611,24,46,25 and over,2000 to 4999,0
+841,furniture/equipment,<0,<100,5179,36,29,25 and over,5000 and over,1
+842,used car,no checking,<100,2993,21,28,25 and over,2000 to 4999,0
+843,repairs,no checking,<100,1943,18,23,Under 25,Under 2000,1
+844,business,no checking,<100,1559,24,50,25 and over,Under 2000,0
+845,furniture/equipment,no checking,<100,3422,18,47,25 and over,2000 to 4999,0
+846,furniture/equipment,0<=X<200,no known savings,3976,21,35,25 and over,2000 to 4999,0
+847,new car,no checking,no known savings,6761,18,68,25 and over,5000 and over,1
+848,new car,no checking,<100,1249,24,28,25 and over,Under 2000,0
+849,radio/tv,<0,<100,1364,9,59,25 and over,Under 2000,0
+850,radio/tv,<0,<100,709,12,57,25 and over,Under 2000,1
+851,new car,<0,<100,2235,20,33,25 and over,2000 to 4999,1
+852,used car,no checking,no known savings,4042,24,43,25 and over,2000 to 4999,0
+853,radio/tv,no checking,<100,1471,15,35,25 and over,Under 2000,0
+854,new car,<0,<100,1442,18,32,25 and over,Under 2000,1
+855,new car,no checking,<100,10875,36,45,25 and over,5000 and over,0
+856,new car,no checking,100<=X<500,1474,24,33,25 and over,Under 2000,0
+857,retraining,no checking,no known savings,894,10,40,25 and over,Under 2000,0
+858,furniture/equipment,no checking,<100,3343,15,28,25 and over,2000 to 4999,0
+859,new car,<0,<100,3959,15,29,25 and over,2000 to 4999,1
+860,new car,no checking,100<=X<500,3577,9,26,25 and over,2000 to 4999,0
+861,used car,no checking,>=1000,5804,24,27,25 and over,5000 and over,0
+862,business,no checking,<100,2169,18,28,25 and over,2000 to 4999,1
+863,radio/tv,<0,<100,2439,24,35,25 and over,2000 to 4999,1
+864,furniture/equipment,no checking,>=1000,4526,27,32,25 and over,2000 to 4999,0
+865,furniture/equipment,no checking,<100,2210,10,25,25 and over,2000 to 4999,1
+866,furniture/equipment,no checking,500<=X<1000,2221,15,20,Under 25,2000 to 4999,0
+867,radio/tv,<0,<100,2389,18,27,25 and over,2000 to 4999,0
+868,furniture/equipment,no checking,<100,3331,12,42,25 and over,2000 to 4999,0
+869,business,no checking,no known savings,7409,36,37,25 and over,5000 and over,0
+870,furniture/equipment,<0,<100,652,12,24,Under 25,Under 2000,0
+871,furniture/equipment,no checking,500<=X<1000,7678,36,40,25 and over,5000 and over,0
+872,new car,>=200,<100,1343,6,46,25 and over,Under 2000,0
+873,business,<0,100<=X<500,1382,24,26,25 and over,Under 2000,0
+874,domestic appliance,no checking,no known savings,874,15,24,Under 25,Under 2000,0
+875,furniture/equipment,<0,<100,3590,12,29,25 and over,2000 to 4999,0
+876,new car,0<=X<200,>=1000,1322,11,40,25 and over,Under 2000,0
+877,radio/tv,<0,<100,1940,18,36,25 and over,Under 2000,0
+878,radio/tv,no checking,<100,3595,36,28,25 and over,2000 to 4999,0
+879,new car,<0,<100,1422,9,27,25 and over,Under 2000,1
+880,radio/tv,no checking,no known savings,6742,30,36,25 and over,5000 and over,0
+881,used car,no checking,<100,7814,24,38,25 and over,5000 and over,0
+882,used car,no checking,no known savings,9277,24,48,25 and over,5000 and over,0
+883,new car,0<=X<200,no known savings,2181,30,36,25 and over,2000 to 4999,0
+884,radio/tv,no checking,<100,1098,18,65,25 and over,Under 2000,0
+885,furniture/equipment,0<=X<200,<100,4057,24,43,25 and over,2000 to 4999,1
+886,education,<0,<100,795,12,53,25 and over,Under 2000,1
+887,business,0<=X<200,no known savings,2825,24,34,25 and over,2000 to 4999,0
+888,business,0<=X<200,<100,15672,48,23,Under 25,5000 and over,1
+889,new car,no checking,<100,6614,36,34,25 and over,5000 and over,0
+890,used car,no checking,no known savings,7824,28,40,25 and over,5000 and over,0
+891,business,<0,<100,2442,27,43,25 and over,2000 to 4999,0
+892,radio/tv,no checking,<100,1829,15,46,25 and over,Under 2000,0
+893,new car,<0,<100,2171,12,38,25 and over,2000 to 4999,0
+894,used car,0<=X<200,<100,5800,36,34,25 and over,5000 and over,0
+895,radio/tv,no checking,no known savings,1169,18,29,25 and over,Under 2000,0
+896,used car,no checking,no known savings,8947,36,31,25 and over,5000 and over,0
+897,radio/tv,<0,<100,2606,21,28,25 and over,2000 to 4999,0
+898,furniture/equipment,no checking,>=1000,1592,12,35,25 and over,Under 2000,0
+899,furniture/equipment,no checking,no known savings,2186,15,33,25 and over,2000 to 4999,0
+900,furniture/equipment,<0,<100,4153,18,42,25 and over,2000 to 4999,1
+901,new car,<0,<100,2625,16,43,25 and over,2000 to 4999,1
+902,new car,no checking,no known savings,3485,20,44,25 and over,2000 to 4999,0
+903,used car,no checking,no known savings,10477,36,42,25 and over,5000 and over,0
+904,radio/tv,no checking,no known savings,1386,15,40,25 and over,Under 2000,0
+905,radio/tv,no checking,<100,1278,24,36,25 and over,Under 2000,0
+906,radio/tv,<0,<100,1107,12,20,Under 25,Under 2000,0
+907,new car,<0,no known savings,3763,21,24,Under 25,2000 to 4999,0
+908,education,0<=X<200,no known savings,3711,36,27,25 and over,2000 to 4999,0
+909,used car,no checking,<100,3594,15,46,25 and over,2000 to 4999,0
+910,new car,0<=X<200,no known savings,3195,9,33,25 and over,2000 to 4999,0
+911,radio/tv,no checking,<100,4454,36,34,25 and over,2000 to 4999,0
+912,furniture/equipment,0<=X<200,<100,4736,24,25,25 and over,2000 to 4999,1
+913,radio/tv,0<=X<200,no known savings,2991,30,25,25 and over,2000 to 4999,0
+914,business,no checking,>=1000,2142,11,28,25 and over,2000 to 4999,0
+915,business,<0,<100,3161,24,31,25 and over,2000 to 4999,1
+916,other,0<=X<200,<100,18424,48,32,25 and over,5000 and over,1
+917,used car,no checking,100<=X<500,2848,10,32,25 and over,2000 to 4999,0
+918,new car,<0,<100,14896,6,68,25 and over,5000 and over,1
+919,furniture/equipment,<0,100<=X<500,2359,24,33,25 and over,2000 to 4999,1
+920,furniture/equipment,<0,<100,3345,24,39,25 and over,2000 to 4999,1
+921,furniture/equipment,no checking,<100,1817,18,28,25 and over,Under 2000,0
+922,radio/tv,no checking,500<=X<1000,12749,48,37,25 and over,5000 and over,0
+923,radio/tv,<0,<100,1366,9,22,Under 25,Under 2000,1
+924,new car,0<=X<200,<100,2002,12,30,25 and over,2000 to 4999,0
+925,furniture/equipment,<0,<100,6872,24,55,25 and over,5000 and over,1
+926,new car,<0,<100,697,12,46,25 and over,Under 2000,1
+927,furniture/equipment,<0,<100,1049,18,21,Under 25,Under 2000,0
+928,used car,<0,<100,10297,48,39,25 and over,5000 and over,1
+929,radio/tv,no checking,no known savings,1867,30,58,25 and over,Under 2000,0
+930,new car,<0,<100,1344,12,43,25 and over,Under 2000,0
+931,furniture/equipment,<0,<100,1747,24,24,Under 25,Under 2000,0
+932,radio/tv,0<=X<200,<100,1670,9,22,Under 25,Under 2000,1
+933,new car,no checking,<100,1224,9,30,25 and over,Under 2000,0
+934,radio/tv,no checking,500<=X<1000,522,12,42,25 and over,Under 2000,0
+935,radio/tv,<0,<100,1498,12,23,Under 25,Under 2000,0
+936,radio/tv,0<=X<200,100<=X<500,1919,30,30,25 and over,Under 2000,1
+937,radio/tv,>=200,<100,745,9,28,25 and over,Under 2000,1
+938,radio/tv,0<=X<200,<100,2063,6,30,25 and over,2000 to 4999,0
+939,education,0<=X<200,<100,6288,60,42,25 and over,5000 and over,1
+940,used car,no checking,no known savings,6842,24,46,25 and over,5000 and over,0
+941,new car,no checking,no known savings,3527,12,45,25 and over,2000 to 4999,0
+942,new car,no checking,<100,1546,10,31,25 and over,Under 2000,0
+943,furniture/equipment,no checking,no known savings,929,24,31,25 and over,Under 2000,0
+944,new car,no checking,<100,1455,4,42,25 and over,Under 2000,0
+945,furniture/equipment,<0,<100,1845,15,46,25 and over,Under 2000,0
+946,new car,0<=X<200,500<=X<1000,8358,48,30,25 and over,5000 and over,0
+947,furniture/equipment,<0,500<=X<1000,3349,24,30,25 and over,2000 to 4999,1
+948,new car,no checking,no known savings,2859,12,38,25 and over,2000 to 4999,0
+949,furniture/equipment,no checking,<100,1533,18,43,25 and over,Under 2000,1
+950,radio/tv,no checking,100<=X<500,3621,24,31,25 and over,2000 to 4999,1
+951,business,0<=X<200,<100,3590,18,40,25 and over,2000 to 4999,0
+952,business,<0,<100,2145,36,24,Under 25,2000 to 4999,1
+953,used car,0<=X<200,500<=X<1000,4113,24,28,25 and over,2000 to 4999,1
+954,furniture/equipment,no checking,<100,10974,36,26,25 and over,5000 and over,1
+955,new car,<0,<100,1893,12,29,25 and over,Under 2000,0
+956,radio/tv,<0,>=1000,1231,24,57,25 and over,Under 2000,0
+957,radio/tv,>=200,no known savings,3656,30,49,25 and over,2000 to 4999,0
+958,radio/tv,0<=X<200,<100,1154,9,37,25 and over,Under 2000,0
+959,new car,<0,<100,4006,28,45,25 and over,2000 to 4999,1
+960,furniture/equipment,0<=X<200,100<=X<500,3069,24,30,25 and over,2000 to 4999,0
+961,radio/tv,no checking,<100,1740,6,30,25 and over,Under 2000,0
+962,new car,0<=X<200,<100,2353,21,47,25 and over,2000 to 4999,0
+963,new car,no checking,no known savings,3556,15,29,25 and over,2000 to 4999,0
+964,radio/tv,no checking,500<=X<1000,2397,24,35,25 and over,2000 to 4999,1
+965,repairs,0<=X<200,<100,454,6,22,Under 25,Under 2000,0
+966,radio/tv,0<=X<200,no known savings,1715,30,26,25 and over,Under 2000,0
+967,radio/tv,0<=X<200,500<=X<1000,2520,27,23,Under 25,2000 to 4999,1
+968,radio/tv,no checking,<100,3568,15,54,25 and over,2000 to 4999,0
+969,radio/tv,no checking,no known savings,7166,42,29,25 and over,5000 and over,0
+970,new car,<0,<100,3939,11,40,25 and over,2000 to 4999,0
+971,repairs,0<=X<200,100<=X<500,1514,15,22,Under 25,Under 2000,0
+972,new car,no checking,<100,7393,24,43,25 and over,5000 and over,0
+973,new car,<0,<100,1193,24,29,25 and over,Under 2000,1
+974,business,<0,<100,7297,60,36,25 and over,5000 and over,1
+975,radio/tv,no checking,<100,2831,30,33,25 and over,2000 to 4999,0
+976,radio/tv,>=200,500<=X<1000,1258,24,57,25 and over,Under 2000,0
+977,radio/tv,0<=X<200,<100,753,6,64,25 and over,Under 2000,0
+978,business,0<=X<200,no known savings,2427,18,42,25 and over,2000 to 4999,0
+979,new car,no checking,<100,2538,24,47,25 and over,2000 to 4999,1
+980,new car,0<=X<200,100<=X<500,1264,15,25,25 and over,Under 2000,1
+981,furniture/equipment,0<=X<200,<100,8386,30,49,25 and over,5000 and over,1
+982,business,no checking,<100,4844,48,33,25 and over,2000 to 4999,1
+983,new car,>=200,100<=X<500,2923,21,28,25 and over,2000 to 4999,0
+984,used car,<0,<100,8229,36,26,25 and over,5000 and over,1
+985,furniture/equipment,no checking,<100,2028,24,30,25 and over,2000 to 4999,0
+986,furniture/equipment,<0,<100,1433,15,25,25 and over,Under 2000,0
+987,business,>=200,<100,6289,42,33,25 and over,5000 and over,0
+988,radio/tv,no checking,100<=X<500,1409,13,64,25 and over,Under 2000,0
+989,used car,<0,<100,6579,24,29,25 and over,5000 and over,0
+990,radio/tv,0<=X<200,<100,1743,24,48,25 and over,Under 2000,0
+991,education,no checking,no known savings,3565,12,37,25 and over,2000 to 4999,0
+992,radio/tv,no checking,100<=X<500,1569,15,34,25 and over,Under 2000,0
+993,radio/tv,<0,no known savings,1936,18,23,Under 25,Under 2000,0
+994,furniture/equipment,<0,<100,3959,36,30,25 and over,2000 to 4999,0
+995,new car,no checking,no known savings,2390,12,50,25 and over,2000 to 4999,0
+996,furniture/equipment,no checking,<100,1736,12,31,25 and over,Under 2000,0
+997,used car,<0,<100,3857,30,40,25 and over,2000 to 4999,0
+998,radio/tv,no checking,<100,804,12,38,25 and over,Under 2000,0
+999,radio/tv,<0,<100,1845,45,23,Under 25,Under 2000,1
+1000,used car,0<=X<200,100<=X<500,4576,45,27,25 and over,2000 to 4999,0
