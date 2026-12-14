@@ -1,0 +1,7 @@
+cutoff,recall_pct,precision_pct,rejection_rate_under_25_pct,rejection_rate_25_and_over_pct,wrongly_rejected_under_25_pct,wrongly_rejected_25_and_over_pct
+0.2,83.3,47.2,61.5,50.9,35.0,40.8
+0.3,80.0,54.5,53.8,41.6,30.0,28.3
+0.4,75.0,62.5,41.0,34.8,20.0,19.2
+0.5,55.0,66.0,38.5,21.7,20.0,10.8
+0.6,36.7,66.7,28.2,13.7,15.0,6.7
+0.7,23.3,63.6,20.5,8.7,15.0,4.2

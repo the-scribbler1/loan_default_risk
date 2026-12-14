@@ -1,0 +1,201 @@
+applicant_id,age,actual_default,predicted_probability,age_group,predicted_default,outcome
+31,36,0,0.203,25 and over,0,Good applicant approved
+129,34,0,0.133,25 and over,0,Good applicant approved
+290,48,1,0.581,25 and over,1,Caught defaulter
+217,31,0,0.582,25 and over,1,Good applicant wrongly rejected
+967,23,1,0.184,Under 25,0,Missed defaulter
+347,23,0,0.141,Under 25,0,Good applicant approved
+538,37,0,0.166,25 and over,0,Good applicant approved
+48,23,0,0.102,Under 25,0,Good applicant approved
+113,28,0,0.59,25 and over,1,Good applicant wrongly rejected
+876,40,0,0.101,25 and over,0,Good applicant approved
+47,39,0,0.153,25 and over,0,Good applicant approved
+669,43,1,0.58,25 and over,1,Caught defaulter
+235,42,0,0.019,25 and over,0,Good applicant approved
+725,21,1,0.393,Under 25,0,Missed defaulter
+762,24,1,0.495,Under 25,1,Caught defaulter
+431,74,0,0.026,25 and over,0,Good applicant approved
+188,68,0,0.096,25 and over,0,Good applicant approved
+260,57,0,0.068,25 and over,0,Good applicant approved
+572,38,0,0.087,25 and over,0,Good applicant approved
+682,37,0,0.04,25 and over,0,Good applicant approved
+515,54,0,0.169,25 and over,0,Good applicant approved
+878,28,0,0.275,25 and over,0,Good applicant approved
+413,42,1,0.118,25 and over,0,Missed defaulter
+571,23,1,0.747,Under 25,1,Caught defaulter
+802,48,0,0.224,25 and over,0,Good applicant approved
+780,67,0,0.491,25 and over,1,Good applicant wrongly rejected
+160,34,0,0.008,25 and over,0,Good applicant approved
+563,29,0,0.298,25 and over,0,Good applicant approved
+684,47,0,0.133,25 and over,0,Good applicant approved
+86,29,0,0.022,25 and over,0,Good applicant approved
+552,45,0,0.106,25 and over,0,Good applicant approved
+330,28,0,0.323,25 and over,0,Good applicant approved
+123,24,0,0.19,Under 25,0,Good applicant approved
+888,23,1,0.753,Under 25,1,Caught defaulter
+672,31,0,0.094,25 and over,0,Good applicant approved
+679,64,0,0.783,25 and over,1,Good applicant wrongly rejected
+339,28,0,0.63,25 and over,1,Good applicant wrongly rejected
+12,24,1,0.871,Under 25,1,Caught defaulter
+22,44,0,0.274,25 and over,0,Good applicant approved
+819,43,0,0.771,25 and over,1,Good applicant wrongly rejected
+859,29,1,0.517,25 and over,1,Caught defaulter
+274,28,1,0.482,25 and over,1,Caught defaulter
+318,48,0,0.092,25 and over,0,Good applicant approved
+374,63,0,0.346,25 and over,0,Good applicant approved
+730,36,0,0.02,25 and over,0,Good applicant approved
+934,42,0,0.027,25 and over,0,Good applicant approved
+832,23,1,0.799,Under 25,1,Caught defaulter
+740,26,1,0.795,25 and over,1,Caught defaulter
+278,49,0,0.095,25 and over,0,Good applicant approved
+436,25,1,0.051,25 and over,0,Missed defaulter
+7,53,0,0.103,25 and over,0,Good applicant approved
+277,26,0,0.05,25 and over,0,Good applicant approved
+331,75,0,0.217,25 and over,0,Good applicant approved
+2,22,1,0.507,Under 25,1,Caught defaulter
+167,33,1,0.656,25 and over,1,Caught defaulter
+797,51,1,0.04,25 and over,0,Missed defaulter
+474,36,0,0.026,25 and over,0,Good applicant approved
+139,35,0,0.047,25 and over,0,Good applicant approved
+200,40,1,0.583,25 and over,1,Caught defaulter
+841,29,1,0.61,25 and over,1,Caught defaulter
+937,28,1,0.149,25 and over,0,Missed defaulter
+854,32,1,0.667,25 and over,1,Caught defaulter
+44,24,0,0.163,Under 25,0,Good applicant approved
+432,29,1,0.534,25 and over,1,Caught defaulter
+648,26,1,0.082,25 and over,0,Missed defaulter
+384,26,0,0.481,25 and over,1,Good applicant wrongly rejected
+804,35,0,0.022,25 and over,0,Good applicant approved
+818,24,0,0.02,Under 25,0,Good applicant approved
+916,32,1,0.465,25 and over,1,Caught defaulter
+142,30,0,0.774,25 and over,1,Good applicant wrongly rejected
+237,23,1,0.276,Under 25,0,Missed defaulter
+945,46,0,0.603,25 and over,1,Good applicant wrongly rejected
+434,33,0,0.117,25 and over,0,Good applicant approved
+464,38,0,0.086,25 and over,0,Good applicant approved
+932,22,1,0.349,Under 25,0,Missed defaulter
+507,36,0,0.021,25 and over,0,Good applicant approved
+800,35,0,0.197,25 and over,0,Good applicant approved
+229,22,1,0.076,Under 25,0,Missed defaulter
+236,30,1,0.731,25 and over,1,Caught defaulter
+609,33,0,0.187,25 and over,0,Good applicant approved
+529,31,1,0.754,25 and over,1,Caught defaulter
+683,33,0,0.231,25 and over,0,Good applicant approved
+654,42,1,0.599,25 and over,1,Caught defaulter
+533,41,0,0.096,25 and over,0,Good applicant approved
+172,26,0,0.095,25 and over,0,Good applicant approved
+666,27,0,0.395,25 and over,0,Good applicant approved
+525,26,0,0.22,25 and over,0,Good applicant approved
+380,52,0,0.068,25 and over,0,Good applicant approved
+549,24,1,0.614,Under 25,1,Caught defaulter
+542,60,0,0.252,25 and over,0,Good applicant approved
+939,42,1,0.927,25 and over,1,Caught defaulter
+338,24,1,0.377,Under 25,0,Missed defaulter
+664,35,0,0.432,25 and over,1,Good applicant wrongly rejected
+855,45,0,0.431,25 and over,1,Good applicant wrongly rejected
+309,24,1,0.259,Under 25,0,Missed defaulter
+663,50,0,0.195,25 and over,0,Good applicant approved
+833,29,1,0.94,25 and over,1,Caught defaulter
+193,36,1,0.473,25 and over,1,Caught defaulter
+805,24,0,0.328,Under 25,0,Good applicant approved
+283,49,0,0.178,25 and over,0,Good applicant approved
+116,47,0,0.038,25 and over,0,Good applicant approved
+373,23,0,0.09,Under 25,0,Good applicant approved
+857,40,0,0.009,25 and over,0,Good applicant approved
+845,47,0,0.4,25 and over,1,Good applicant wrongly rejected
+716,63,0,0.015,25 and over,0,Good applicant approved
+84,58,0,0.11,25 and over,0,Good applicant approved
+846,35,0,0.077,25 and over,0,Good applicant approved
+710,37,0,0.19,25 and over,0,Good applicant approved
+39,37,0,0.123,25 and over,0,Good applicant approved
+599,31,1,0.124,25 and over,0,Missed defaulter
+305,44,1,0.418,25 and over,1,Caught defaulter
+191,54,1,0.031,25 and over,0,Missed defaulter
+659,28,0,0.593,25 and over,1,Good applicant wrongly rejected
+220,64,0,0.087,25 and over,0,Good applicant approved
+718,32,0,0.11,25 and over,0,Good applicant approved
+90,28,1,0.606,25 and over,1,Caught defaulter
+195,21,1,0.526,Under 25,1,Caught defaulter
+134,47,0,0.409,25 and over,1,Good applicant wrongly rejected
+456,29,0,0.241,25 and over,0,Good applicant approved
+665,50,0,0.16,25 and over,0,Good applicant approved
+794,51,0,0.371,25 and over,0,Good applicant approved
+130,29,1,0.434,25 and over,1,Caught defaulter
+143,27,0,0.478,25 and over,1,Good applicant wrongly rejected
+658,37,0,0.173,25 and over,0,Good applicant approved
+478,25,0,0.509,25 and over,1,Good applicant wrongly rejected
+807,26,0,0.076,25 and over,0,Good applicant approved
+699,24,0,0.083,Under 25,0,Good applicant approved
+621,27,0,0.12,25 and over,0,Good applicant approved
+348,23,0,0.532,Under 25,1,Good applicant wrongly rejected
+258,29,1,0.527,25 and over,1,Caught defaulter
+71,30,0,0.224,25 and over,0,Good applicant approved
+405,43,0,0.318,25 and over,0,Good applicant approved
+396,32,0,0.893,25 and over,1,Good applicant wrongly rejected
+222,23,0,0.726,Under 25,1,Good applicant wrongly rejected
+595,40,1,0.137,25 and over,0,Missed defaulter
+752,23,1,0.52,Under 25,1,Caught defaulter
+795,32,0,0.396,25 and over,0,Good applicant approved
+801,54,0,0.306,25 and over,0,Good applicant approved
+803,24,0,0.241,Under 25,0,Good applicant approved
+588,21,0,0.321,Under 25,0,Good applicant approved
+466,63,0,0.515,25 and over,1,Good applicant wrongly rejected
+954,26,1,0.598,25 and over,1,Caught defaulter
+773,36,0,0.013,25 and over,0,Good applicant approved
+891,43,0,0.49,25 and over,1,Good applicant wrongly rejected
+692,25,0,0.368,25 and over,0,Good applicant approved
+511,26,1,0.406,25 and over,1,Caught defaulter
+545,61,0,0.095,25 and over,0,Good applicant approved
+524,23,0,0.045,Under 25,0,Good applicant approved
+792,41,0,0.034,25 and over,0,Good applicant approved
+486,47,1,0.414,25 and over,1,Caught defaulter
+942,31,0,0.044,25 and over,0,Good applicant approved
+948,38,0,0.244,25 and over,0,Good applicant approved
+221,26,0,0.413,25 and over,1,Good applicant wrongly rejected
+697,29,0,0.032,25 and over,0,Good applicant approved
+747,23,0,0.729,Under 25,1,Good applicant wrongly rejected
+108,32,0,0.355,25 and over,0,Good applicant approved
+997,40,0,0.329,25 and over,0,Good applicant approved
+922,37,0,0.205,25 and over,0,Good applicant approved
+264,57,0,0.309,25 and over,0,Good applicant approved
+14,60,1,0.473,25 and over,1,Caught defaulter
+376,37,1,0.653,25 and over,1,Caught defaulter
+975,33,0,0.077,25 and over,0,Good applicant approved
+999,23,1,0.617,Under 25,1,Caught defaulter
+284,63,0,0.024,25 and over,0,Good applicant approved
+135,21,0,0.177,Under 25,0,Good applicant approved
+79,39,0,0.175,25 and over,0,Good applicant approved
+337,23,0,0.189,Under 25,0,Good applicant approved
+354,28,1,0.772,25 and over,1,Caught defaulter
+183,40,1,0.499,25 and over,1,Caught defaulter
+298,45,0,0.026,25 and over,0,Good applicant approved
+564,37,1,0.423,25 and over,1,Caught defaulter
+535,25,0,0.135,25 and over,0,Good applicant approved
+168,20,0,0.17,Under 25,0,Good applicant approved
+3,49,0,0.06,25 and over,0,Good applicant approved
+29,34,0,0.13,25 and over,0,Good applicant approved
+994,30,0,0.722,25 and over,1,Good applicant wrongly rejected
+861,27,0,0.018,25 and over,0,Good applicant approved
+179,31,0,0.132,25 and over,0,Good applicant approved
+789,50,1,0.884,25 and over,1,Caught defaulter
+294,56,0,0.22,25 and over,0,Good applicant approved
+297,20,0,0.048,Under 25,0,Good applicant approved
+262,55,0,0.488,25 and over,1,Good applicant wrongly rejected
+700,40,0,0.637,25 and over,1,Good applicant wrongly rejected
+230,22,0,0.873,Under 25,1,Good applicant wrongly rejected
+993,23,0,0.187,Under 25,0,Good applicant approved
+918,68,1,0.88,25 and over,1,Caught defaulter
+678,24,1,0.636,Under 25,1,Caught defaulter
+726,41,0,0.025,25 and over,0,Good applicant approved
+849,59,0,0.17,25 and over,0,Good applicant approved
+743,41,0,0.047,25 and over,0,Good applicant approved
+65,26,0,0.208,25 and over,0,Good applicant approved
+356,23,1,0.72,Under 25,1,Caught defaulter
+23,48,0,0.157,25 and over,0,Good applicant approved
+580,27,0,0.167,25 and over,0,Good applicant approved
+97,61,0,0.038,25 and over,0,Good applicant approved
+523,53,1,0.901,25 and over,1,Caught defaulter
+978,42,0,0.184,25 and over,0,Good applicant approved
+53,25,0,0.097,25 and over,0,Good applicant approved
+543,31,1,0.467,25 and over,1,Caught defaulter
+424,34,0,0.073,25 and over,0,Good applicant approved
