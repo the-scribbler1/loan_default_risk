@@ -1,30 +1,26 @@
+# Day 2: What My Models Are Telling Me
 
-# Day 2: Model Performance and Fairness Metrics
+## How well the models rank risk (ROC AUC)
+Logistic regression scored 0.809 and random forest scored 0.805. A score of 0.5 would mean the model is guessing, and 1.0 would be perfect, so both models are doing a solid job of telling apart people who repay from people who default. The gap between them is so small that I treat them as tied on this measure. The real differences show up in precision and recall.
 
-## 1. ROC AUC
-- Logistic Regression: 0.809 (80.9%)
-- Random Forest: 0.805 (80.5%)
-- Interpretation: Logistic Regression performs slightly better at distinguishing between applicants who repay and those who default.
+## When the model says "default," how often is it right? (Precision)
+Logistic regression: 55%. Random forest: 61%.
+For every 100 applicants random forest flags as risky, about 61 actually defaulted and 39 would have paid back. Logistic regression flags more people who would have been fine. In real life, those are customers a bank turns away for no good reason.
 
-## 2. Precision
-- Logistic Regression: 0.55 (55%) for defaulted applicants.
-- Random Forest: 0.61 (61%) for defaulted applicants.
-- Interpretation: When predicting default, Random Forest is more precise. A higher precision means fewer applicants who would repay are incorrectly flagged as defaulters.
+## How many actual defaulters does the model catch? (Recall)
+Logistic regression: 77%. Random forest: 65%.
+Out of every 100 people who really defaulted, logistic regression catches 77 and random forest catches 65. For a bank, a missed default usually costs more than a rejected application, so I lean toward logistic regression here. It is also easier to explain to a regulator or a customer.
 
-## 3. Recall
-- Logistic Regression: 0.77 (77%) for defaulted applicants.
-- Random Forest: 0.65 (65%) for defaulted applicants.
-- Interpretation: Logistic Regression identifies a larger proportion of actual defaulters. It catches 77% compared with Random Forest's 65%.
+## What pushes predicted risk up? (Top risk factors)
+1. Loan purpose is education (coefficient 1.077)
+2. Checking account balance below zero (0.612)
+3. Savings below 100 (0.604)
 
-## 4. Top Three Risk Factors
-1. Purpose: Education (coefficient: 1.077)
-2. Checking status: Less than zero (coefficient: 0.612)
-3. Savings status: Less than 100 (coefficient: 0.604)
+These come from the logistic regression model. Each one is compared against a baseline category, not against every other option, and the numbers show direction and relative strength rather than a percentage increase. They show patterns linked to higher risk, not proof that these things cause default.
 
-These are the three strongest positive coefficients in the supplied Logistic Regression results. They indicate associations with higher predicted default risk, not proof of causation.
+## Does the model treat age groups differently? (Fairness check)
+Applicants 25 and over: 202 people in the test set. The model would reject 39.6% of them, and 27.0% of the good borrowers in this group were wrongly turned down.
 
-## 5. Age Group Fairness Analysis
-- Group 1 (25 and over): 202 applicants; rejection rate 39.6%; wrongly rejected good applicants 27.0%.
-- Group 2 (Under 25): 48 applicants; rejection rate 54.2%; wrongly rejected good applicants 30.4%.
-- Performance Gap: Under-25 applicants have a 14.6 percentage-point higher rejection rate and a 3.4 percentage-point higher wrongful rejection rate.
-- Interpretation: The model rejects a larger proportion of younger applicants. This difference deserves further investigation to determine whether the model treats age groups fairly.
+Applicants under 25: 48 people in the test set. The model would reject 54.2% of them, and 30.4% of the good borrowers in this group were wrongly turned down.
+
+Younger applicants get rejected about 15 percentage points more often, and good borrowers under 25 are wrongly turned down slightly more often too. That gap is worth flagging. However, the under 25 group has only 48 people, so a handful of applicants could move these numbers a lot. I would want more data before calling it unfair, but it is exactly the kind of result a lender should investigate.
